@@ -41,9 +41,9 @@
     "prorateNote": "",
     "optionFees": "选项费用",
     "optionHighlight": "8个选项",
-    "optionNote": "※不需要的选项请务必在<span id=\"campaign-option-cancel-deadline\">17月末</span>前解约。",
-    "optionCancelDeadline": "17月末",
-    "noticeDeadline": "17月末前",
+    "optionNote": "※不需要的选项请务必在<span id=\"campaign-option-cancel-deadline\">1月末</span>前解约。",
+    "optionCancelDeadline": "1月末",
+    "noticeDeadline": "1月末前",
     "julyFeeLabel": "7月会费<br><span class=\"label-sub\">7月免费</span>",
     "afterFeb2027": "2027年3月〜",
     "monthsNote": "2026年12月至2027年7月的三个月",
@@ -71,10 +71,10 @@
   "conditions": {
     "badge": "活动注意事项",
     "itemInitial": "入会时产生初期费用5,500日元（含税）",
-    "item1": "须在籍至<strong class=\"cond-em\">2027年7月末</strong>",
-    "item2": "中途退会时产生解约金33,000日元（含税）",
-    "item3": "8个选项入会时<strong class=\"cond-em\">自动签约</strong>。不需要时请务必在<strong class=\"cond-em\">17月末前</strong>解约",
-    "item4": "<strong class=\"cond-em\">法人入会</strong>不适用本活动"
+    "item1": "适用本活动须在籍至<strong class=\"cond-em\">2027年7月末</strong>",
+    "item2": "期间内退会时产生解约金33,000日元（含税）",
+    "item3": "各项选项均<strong class=\"cond-em\">自动签约</strong>。如需在选项免费期间解约，请务必在<strong class=\"cond-em\">1月末前</strong>通过 JOYFIT App 解约。未提交解约申请将自动续约。因忘记解约产生的费用不予退款。",
+    "item4": "法人入会不适用"
   },
   "steps": {
     "step1Badge": "追加特典",
@@ -108,7 +108,7 @@
     "prevPaid": "上一项活动外选项",
     "nextPaid": "下一项活动外选项",
     "noticeTitle": "选项注意事项",
-    "noticeBody": "8个选项入会时<strong class=\"cond-em\">自动签约</strong><br />不需要时请务必在<strong class=\"cond-em\" id=\"campaign-notice-deadline\">17月末前</strong>解约<br /><br />入会后可通过<strong>[JOYFIT APP]</strong>解约<br />解约后当月仍可使用服务",
+    "noticeBody": "8个选项入会时<strong class=\"cond-em\">自动签约</strong><br />不需要时请务必在<strong class=\"cond-em\" id=\"campaign-notice-deadline\">1月末前</strong>解约<br /><br />入会后可通过<strong>[JOYFIT APP]</strong>解约<br />解约后当月仍可使用服务",
     "noticeWarning": "※忘记解约不予退款",
     "cancelVideo": "点击此处查看解约方法",
     "monthlyPrefix": "月费",

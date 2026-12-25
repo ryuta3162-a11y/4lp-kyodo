@@ -213,10 +213,10 @@
     setHtml(
       'campaign-option-note',
       'pricing.optionNote',
-      '※不要な場合は<span id="campaign-option-cancel-deadline">12月末日</span>までに必ず解約をお願いいたします。'
+      '※不要な場合は<span id="campaign-option-cancel-deadline">1月末日</span>までに必ず解約をお願いいたします。'
     );
-    setText('campaign-option-cancel-deadline', 'pricing.optionCancelDeadline', '12月末日');
-    setText('campaign-notice-deadline', 'pricing.noticeDeadline', '12月末日まで');
+    setText('campaign-option-cancel-deadline', 'pricing.optionCancelDeadline', '1月末日');
+    setText('campaign-notice-deadline', 'pricing.noticeDeadline', '1月末日まで');
 
     if (window.JoyfitI18n && JoyfitI18n.getLanguage() !== 'ja') {
       setText('dynamic-date-label', 'pricing.joinAmountLabel', 'ご入会時のお支払い金額');

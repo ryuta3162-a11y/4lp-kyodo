@@ -41,9 +41,9 @@
     "prorateNote": "",
     "optionFees": "option fees",
     "optionHighlight": "8 options",
-    "optionNote": "※Cancel unwanted options by <span id=\"campaign-option-cancel-deadline\">end of December</span>.",
-    "optionCancelDeadline": "end of December",
-    "noticeDeadline": "end of December",
+    "optionNote": "※Cancel unwanted options by <span id=\"campaign-option-cancel-deadline\">the end of January</span>.",
+    "optionCancelDeadline": "the end of January",
+    "noticeDeadline": "the end of January",
     "julyFeeLabel": "July fee<br><span class=\"label-sub\">July free</span>",
     "afterFeb2027": "From Mar 2027",
     "monthsNote": "3 months from Dec 2026 to Jul 2027",
@@ -71,10 +71,10 @@
   "conditions": {
     "badge": "Campaign terms",
     "itemInitial": "Initial fee of ¥5,500 (tax incl.) is charged at signup",
-    "item1": "Membership through <strong class=\"cond-em\">end of Jul 2027</strong> is required",
-    "item2": "If you leave early, a cancellation fee of ¥33,000 (tax incl.) applies",
-    "item3": "All 8 options are <strong class=\"cond-em\">auto-enrolled</strong> at signup. Cancel unwanted ones by <strong class=\"cond-em\">end of December</strong>",
-    "item4": "<strong class=\"cond-em\">Corporate memberships</strong> are not eligible for this campaign"
+    "item1": "To qualify for this campaign, membership through <strong class=\"cond-em\">the end of July 2027</strong> is required",
+    "item2": "If you withdraw during this period, a cancellation fee of ¥33,000 (tax incl.) applies",
+    "item3": "All options are <strong class=\"cond-em\">auto-enrolled</strong>. To cancel during the free option period, please cancel via the JOYFIT App by <strong class=\"cond-em\">the end of January</strong>. If you do not submit a cancellation request, the options will auto-renew. Refunds cannot be issued for missed cancellations.",
+    "item4": "Corporate memberships are not eligible"
   },
   "steps": {
     "step1Badge": "Bonus perks",
@@ -108,7 +108,7 @@
     "prevPaid": "Previous non-campaign option",
     "nextPaid": "Next non-campaign option",
     "noticeTitle": "Option notes",
-    "noticeBody": "All 8 options are <strong class=\"cond-em\">auto-enrolled</strong> at signup<br />Cancel unwanted options by <strong class=\"cond-em\" id=\"campaign-notice-deadline\">end of December</strong><br /><br />Cancel anytime after joining via <strong>[JOYFIT APP]</strong><br />You can use services through month-end after canceling",
+    "noticeBody": "All 8 options are <strong class=\"cond-em\">auto-enrolled</strong> at signup<br />Cancel unwanted options by <strong class=\"cond-em\" id=\"campaign-notice-deadline\">the end of January</strong><br /><br />Cancel anytime after joining via <strong>[JOYFIT APP]</strong><br />You can use services through month-end after canceling",
     "noticeWarning": "※No refunds if you forget to cancel",
     "cancelVideo": "Tap here for how to cancel",
     "monthlyPrefix": "Monthly",
