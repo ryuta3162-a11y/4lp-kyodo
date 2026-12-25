@@ -4,25 +4,27 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>JOYFIT24経堂 秋の体リセットキャンペーン</title>
+    <title>JOYFIT24経堂 クリスマスキャンペーン｜月会費3,300円＋初期費用0円</title>
     <!-- OGP（LINE等は絶対URL必須）: 公開先が決まったら REPLACE_ORIGIN を https://ドメイン まで（末尾スラッシュなし）で一括置換。ogp.jpg は 1200×630px 前後推奨 -->
-    <meta name="description" content="JOYFIT24経堂 秋の体リセットキャンペーン。9月会費0円・10月〜2027年3月各月3,289円(税込)・9・10月オプション0円。10月16日（金）まで・先着30名。" />
+    <meta name="description" content="JOYFIT24経堂クリスマスキャンペーン。12/19(土)〜12/25(金)の期間中のご入会で、3ヶ月間 月会費3,300円（税込）、さらに初期費用0円（税込）。" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ja_JP" />
-    <meta property="og:title" content="JOYFIT24経堂 秋の体リセットキャンペーン" />
-    <meta property="og:description" content="JOYFIT24経堂の秋の体リセットキャンペーン。9月会費0円・10月〜2027年3月各月3,289円(税込)・9・10月オプション0円。10月16日（金）まで・先着30名。" />
+    <meta property="og:title" content="JOYFIT24経堂 クリスマスキャンペーン｜月会費3,300円＋初期費用0円" />
+    <meta property="og:description" content="JOYFIT24経堂クリスマスキャンペーン。12/19(土)〜12/25(金)の期間中のご入会で、3ヶ月間 月会費3,300円（税込）、さらに初期費用0円（税込）。" />
     <meta property="og:url" content="REPLACE_ORIGIN/index.html" />
-    <meta property="og:image" content="REPLACE_ORIGIN/ogp.jpg" />
-    <meta property="og:image:alt" content="JOYFIT24経堂 秋の体リセットキャンペーン" />
+    <meta property="og:image" content="/xmas/ogp.png" />
+    <meta property="og:image:alt" content="JOYFIT24経堂限定キャンペーン" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="JOYFIT24経堂 秋の体リセットキャンペーン" />
-    <meta name="twitter:description" content="JOYFIT24経堂の秋の体リセットキャンペーン。9月会費0円・10月〜2027年3月各月3,289円(税込)・9・10月オプション0円。10月16日（金）まで・先着30名。" />
-    <meta name="twitter:image" content="REPLACE_ORIGIN/ogp.jpg" />
+    <meta name="twitter:title" content="JOYFIT24経堂 クリスマスキャンペーン｜月会費3,300円＋初期費用0円" />
+    <meta name="twitter:description" content="JOYFIT24経堂クリスマスキャンペーン。12/19(土)〜12/25(金)の期間中のご入会で、3ヶ月間 月会費3,300円（税込）、さらに初期費用0円（税込）。" />
+    <meta name="twitter:image" content="/xmas/ogp.png" />
+    <base href="/xmas/" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- 視認性の高い Noto Sans JP に完全統一 -->
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;600;700;800;900&family=Inter+Tight:wght@900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="i18n.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
@@ -36,7 +38,9 @@
             --brand-red: #C21632;
             --brand-dark: #C21632;
             --lp-frame: #111111;
-            --lp-frame-shadow: none;
+            --lp-frame-shadow: 0 5px 0 #111111;
+            --lp-radius: 14px;
+            --lp-lip: 0 5px 0 #111111;
             /* 白 / 黒 / グレー / 濃い赤 */
             --gold-main: #111111; 
             --gold-light: #ffffff; 
@@ -53,16 +57,16 @@
             --color-dark: #111111;
             --color-text: #111111;
             --bg-body: #ffffff;
-            --radius-lg: 0;
-            --radius-md: 0;
-            --shadow-soft: none;
+            --radius-lg: 14px;
+            --radius-md: 12px;
+            --shadow-soft: 0 5px 0 #111111;
 
             /* 文字サイズ体系 */
             --text-body: 1rem;       /* 説明・ラベル共通 */
             --text-body-sm: 0.95rem;
             --text-note: 0.78rem;    /* ※・注意事項 */
-            --num-hero: clamp(4.6rem, 26vw, 6.4rem); /* 3,630：端末幅を活かす */
-            --num-zero: clamp(4.2rem, 24vw, 5.8rem); /* 0円 */
+            --num-hero: clamp(4.85rem, 24.5vw, 6.6rem);
+            --num-zero: clamp(4.4rem, 23vw, 6rem); /* 0円 */
             --num-sub: 1.2rem; /* ご入会時金額（控えめ） */
             --num-mini: 1.15rem;     /* 通常月額など */
             
@@ -76,12 +80,11 @@
         body {
             font-family: 'Noto Sans JP', sans-serif !important;
             text-align: center;
-            margin: 0; padding: 0; padding-bottom: 120px;
+            margin: 0; padding: 0; padding-bottom: 40px;
             overflow-x: hidden; 
             color: var(--color-text);
             background-color: var(--bg-body);
         }
-        body.banner-hidden { padding-bottom: 40px; }
         body.top-banner-hidden { --lp-top-banner-offset: 0px; }
 
         /* 数字強調用クラス (Noto Sans JPの極太を指定) */
@@ -172,7 +175,7 @@
         }
         .reveal-up.is-visible { opacity: 1; transform: translateY(0); }
 
-        .lp-wrapper { width: 100%; max-width: var(--container-max-width); margin: 0 auto; padding: calc(2.85rem + env(safe-area-inset-top)) 15px 0; display: flex; flex-direction: column; align-items: center; position: relative; z-index: 10; }
+        .lp-wrapper { width: 100%; max-width: var(--container-max-width); margin: 0 auto; padding: calc(3.05rem + env(safe-area-inset-top)) 15px 0; display: flex; flex-direction: column; align-items: center; position: relative; z-index: 10; }
         @media (min-width: 768px) {
             .lp-wrapper { padding-top: calc(3.25rem + env(safe-area-inset-top)); }
         }
@@ -181,6 +184,10 @@
         }
         
         .plan-selection-section { width: 100%; margin: 0 auto; }
+        .plan-selection-section.py-4 {
+            padding-top: 0.5rem !important;
+            padding-bottom: 1rem !important;
+        }
         
         /* 見出し（控えめ・本文と一体化） */
         .campaign-header-enhanced {
@@ -293,7 +300,7 @@
         .plan-container-wrapper {
             overflow: visible;
             border-radius: 0;
-            background-color: #fff;
+            background-color: transparent;
             box-shadow: none;
             padding-top: 0.35rem;
             padding-bottom: 0;
@@ -306,7 +313,7 @@
             text-align: left;
             border: none;
             box-shadow: none;
-            background: #ffffff;
+            background: transparent;
         }
         .price-list { padding: 0 0.35rem; }
         .campaign-header-enhanced .deadline-text {
@@ -410,13 +417,12 @@
             gap: 0;
             grid-template-columns: none;
             min-height: 0;
-            margin: 0.35rem 0 0.85rem;
-            padding: 1.25rem var(--hy-pad-x) 1.95rem;
+            margin: 0.32rem 0 1.05rem;
+            padding: 1.05rem var(--hy-pad-x) 1.4rem;
             border: 2px solid #111111;
-            border-radius: 0;
-            border-bottom: 1px solid #111111;
+            border-radius: var(--lp-radius);
             background: #ffffff;
-            box-shadow: none;
+            box-shadow: var(--lp-lip), inset 0 1px 0 rgba(255, 255, 255, 0.9);
             color: #111111;
             overflow: hidden;
             animation: halfYearIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
@@ -463,14 +469,12 @@
         .price-item--half-year .half-year-catch {
             order: 1;
             align-self: stretch;
-            margin: 0 0 1.2rem;
-            padding: 0.85rem 0.4rem;
+            margin: 0 0 0.55rem;
+            padding: 0.35rem 0.4rem 0.2rem;
             background: none;
             border: none;
-            box-shadow:
-                0 1px 0 #111111,
-                0 -1px 0 #111111;
-            font-size: clamp(1.12rem, 4.4vw, 1.38rem);
+            box-shadow: none;
+            font-size: clamp(1.22rem, 4.9vw, 1.5rem);
             font-weight: 900;
             letter-spacing: 0.14em;
             color: #111111;
@@ -483,24 +487,106 @@
         }
         .half-year-period {
             display: flex;
-            flex-wrap: wrap;
+            flex-direction: column;
+            flex-wrap: nowrap;
             justify-content: center;
             align-items: center;
-            gap: 0.45em 0.55em;
-            margin: 0 0 1.25rem;
+            gap: 0;
+            margin: 0 0 0.65rem;
             order: 2;
-            font-size: clamp(0.78rem, 3vw, 0.95rem);
             font-weight: 800;
             letter-spacing: 0.04em;
             color: #111111;
-            line-height: 1.45;
+            line-height: 1;
             max-width: 100%;
-            padding: 0.15rem 0.2rem 0;
+            padding: 0.15rem 0 0.2rem;
             border: none;
         }
         .half-year-months {
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: flex-end;
+            justify-content: center;
+            column-gap: 0.55rem;
             min-width: 0;
+            width: 100%;
+            max-width: 100%;
             text-align: center;
+        }
+        .hy-year-group {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.28rem;
+            min-width: 0;
+            flex: 0 1 auto;
+            width: auto;
+        }
+        .hy-year-months {
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: flex-end;
+            justify-content: center;
+            gap: 0.28rem;
+            width: auto;
+        }
+        .hy-year-label {
+            display: inline-flex;
+            align-items: flex-end;
+            justify-content: center;
+            font-size: clamp(0.68rem, 2.6vw, 0.82rem);
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            color: #7a7a7a;
+            line-height: 1;
+        }
+        .hy-year-label .hy-n {
+            font-size: 1em;
+            font-weight: 800;
+            line-height: 0.9;
+            font-variant-numeric: tabular-nums;
+        }
+        .hy-year-label .hy-u {
+            font-size: 0.5em;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            line-height: 1;
+            margin-left: 0.06em;
+            transform: translateY(0.02em);
+        }
+        .hy-month {
+            display: inline-flex;
+            align-items: flex-end;
+            justify-content: center;
+            min-width: 0;
+            flex: 0 0 auto;
+            font-size: clamp(0.95rem, 4.1vw, 1.22rem);
+            font-weight: 900;
+            letter-spacing: 0;
+            line-height: 1;
+            padding: 0;
+            border: none;
+            white-space: nowrap;
+        }
+        .hy-month .hy-n {
+            font-size: 1em;
+            font-weight: 900;
+            line-height: 0.88;
+            font-variant-numeric: tabular-nums;
+        }
+        .hy-month .hy-u {
+            font-size: 0.5em;
+            font-weight: 800;
+            line-height: 1;
+            margin-left: 0.05em;
+            transform: translateY(0.04em);
+        }
+        .hy-year-rule {
+            width: 1px;
+            height: 1.15em;
+            margin: 0 0 0.08em;
+            background: #C21632;
+            flex-shrink: 0;
         }
         .half-year-price-prefix {
             flex: 0 0 auto;
@@ -532,7 +618,7 @@
             justify-content: center;
             gap: 0;
             white-space: nowrap;
-            padding: 0.2rem 0 0.35rem;
+            padding: 0.22rem 0 0.32rem;
             order: 3;
             animation: halfYearPricePop 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
         }
@@ -542,17 +628,17 @@
         }
         .price-item--half-year .half-year-price {
             display: inline;
-            font-size: clamp(4.6rem, 23.5vw, 6.5rem);
+            font-size: clamp(4.85rem, 24.5vw, 6.6rem);
             font-weight: 900;
-            letter-spacing: -0.02em;
-            line-height: 1.16;
+            letter-spacing: -0.03em;
+            line-height: 0.95;
             color: #C21632;
             text-shadow: none;
             -webkit-text-stroke: 0;
         }
         .price-item--half-year .half-year-yen {
             display: inline;
-            font-size: clamp(1.2rem, 4.8vw, 1.65rem);
+            font-size: clamp(1.45rem, 5.6vw, 1.95rem);
             font-weight: 900;
             color: #C21632;
             letter-spacing: 0;
@@ -561,83 +647,559 @@
         }
         .price-item--half-year .half-year-unit {
             display: block;
-            order: 4;
-            margin: 1.35rem 0 0;
+            order: 5;
+            margin: 0.2rem 0 0;
             padding: 0;
-            font-size: clamp(0.85rem, 3.3vw, 1rem);
+            font-size: clamp(0.78rem, 3vw, 0.95rem);
             font-weight: 800;
-            color: #111111;
+            color: #444444;
             background: none;
             border-radius: 0;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.08em;
             white-space: nowrap;
         }
-        /* オプション特典：半年間値引きと同型 */
-        .price-item--option-hero {
+        /* ========================================
+           DECEMBER CAMPAIGN — PREMIUM FIRST VIEW
+           （.fv-stage--dec-premium 配下のみ。他セクションへ影響させない）
+           ======================================== */
+        .fv-stage.fv-stage--dec-premium {
+            --fv-red: #C21632;
+            --fv-ink: #161616;
+            --fv-muted: #686868;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            width: 100%;
+            max-width: 36rem;
+            margin-inline: auto;
+            padding:
+                clamp(1.85rem, 5.5vh, 3rem)
+                clamp(0.9rem, 3.2vw, 1.65rem)
+                1.75rem;
+            box-sizing: border-box;
+            isolation: isolate;
+            container-type: inline-size;
+            background: transparent;
+        }
+        .fv-stage.fv-stage--dec-premium::before {
+            content: none;
+        }
+        .fv-stage--dec-premium .price-showcase,
+        .fv-stage--dec-premium .price-list {
             display: block;
-            grid-template-columns: none;
-            min-height: 0;
-            padding: 1.35rem 0.15rem 1.45rem;
-            margin: 0.1rem 0 0.4rem;
-            border-bottom: none;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo {
+            display: block;
+            width: 100%;
+            min-width: 0;
+            margin: 0;
+            padding: 0;
+            border: 0 !important;
+            border-radius: 0 !important;
+            background: transparent !important;
+            box-shadow: none !important;
+            overflow: visible;
+            animation: none;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo::before,
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo::after {
+            content: none;
+        }
+        .fv-stage--dec-premium .half-year-main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: clamp(1.05rem, 3.8cqi, 1.35rem);
+            width: 100%;
+            min-width: 0;
+            padding: 0;
+            margin: 0;
             text-align: center;
-            background: #ffffff;
+            color: var(--fv-ink);
+            font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+        }
+        .fv-stage--dec-premium .fv-brand-kicker {
+            order: -1;
+            display: inline-flex;
+            align-items: baseline;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.35em 0.45em;
+            margin: 0;
+            padding: 0;
+            font-size: clamp(1.15rem, 5.6cqi, 1.55rem);
+            font-weight: 900;
+            letter-spacing: 0.08em;
+            line-height: 1.25;
+            color: var(--fv-ink);
+            text-shadow: none;
+            animation: joyDecRise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .fv-brand-kicker__name {
+            letter-spacing: 0.06em;
+        }
+        .fv-stage--dec-premium .fv-brand-kicker__mark {
+            color: var(--fv-red);
+            font-size: 1.08em;
+            letter-spacing: 0.2em;
+            text-shadow: none;
+        }
+        .fv-stage--dec-premium .fv-urgency {
+            order: 0;
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem 0.45rem;
+            margin: 0;
+            padding: 0;
+            font-size: clamp(0.78rem, 3.1cqi, 0.9rem);
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            line-height: 1.35;
+            color: var(--fv-ink);
+            animation: joyDecRise 0.7s 0.04s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .fv-urgency__deadline {
+            color: var(--fv-red);
+        }
+        .fv-stage--dec-premium .fv-urgency__sep {
+            color: #b0b0b0;
+            font-weight: 700;
+        }
+        .fv-stage--dec-premium .fv-urgency__left .dynamic-remaining-count {
+            color: var(--fv-red);
+            font-variant-numeric: tabular-nums;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo .half-year-catch {
+            order: 1;
+            display: inline-flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            align-items: baseline;
+            justify-content: center;
+            gap: 0.28em;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            background: none;
+            font-size: inherit;
+            font-weight: 900;
+            letter-spacing: 0;
+            line-height: 1.1;
+            text-indent: 0;
+            color: var(--fv-ink);
+            white-space: nowrap;
+            animation: joyDecRise 0.75s 0.06s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .fv-catch-lead {
+            display: inline;
+            font-size: clamp(1.7rem, 8.2cqi, 2.45rem);
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            line-height: 1.1;
+            color: var(--fv-red);
+            text-shadow: none;
+        }
+        .fv-stage--dec-premium .fv-catch-sub {
+            display: inline;
+            font-size: clamp(1.7rem, 8.2cqi, 2.45rem);
+            font-weight: 900;
+            letter-spacing: 0.08em;
+            line-height: 1.1;
+            color: var(--fv-ink);
+            text-indent: 0;
+            text-shadow: none;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo .half-year-period {
+            order: 2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            background: none;
+            animation: joyDecRise 0.75s 0.12s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .hy-months-flow {
+            display: flex;
+            align-items: baseline;
+            justify-content: center;
+            gap: clamp(0.7rem, 3.5cqi, 1.15rem);
+            width: auto;
+            margin: 0 auto;
+            padding: 0;
+            border: 0;
+            line-height: 1;
+        }
+        .fv-stage--dec-premium .hy-m {
+            display: inline-flex;
+            flex-direction: row;
+            align-items: baseline;
+            justify-content: center;
+            gap: 0.04em;
+            min-width: 0;
+            line-height: 1;
+        }
+        .fv-stage--dec-premium .hy-m .hy-n {
+            display: inline-block;
+            font-family: "Inter Tight", Inter, "Helvetica Neue", Arial, sans-serif;
+            font-size: clamp(1.85rem, 8.5cqi, 2.45rem);
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            font-variant-numeric: tabular-nums;
+            text-align: center;
+            color: var(--fv-ink);
+            line-height: 1;
+            text-shadow: none;
+        }
+        .fv-stage--dec-premium .hy-m .hy-u {
+            display: inline-block;
+            font-size: 0.72em;
+            font-weight: 800;
+            letter-spacing: 0;
+            color: var(--fv-ink);
+            line-height: 1;
+        }
+        .fv-stage--dec-premium .hy-sep {
+            display: inline-block;
+            width: 0.7rem;
+            height: 1.5px;
+            margin: 0;
+            border: 0;
+            border-radius: 999px;
+            background: var(--fv-red);
+            opacity: 0.65;
+            flex-shrink: 0;
+            align-self: center;
+            transform-origin: center;
+            animation: joyDecSep 0.7s 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .hy-range {
+            display: none !important;
+        }
+        .fv-stage--dec-premium .half-year-usual {
+            order: 3;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            font-size: clamp(0.78rem, 3.3cqi, 0.92rem);
+            font-weight: 600;
+            letter-spacing: 0.025em;
+            color: var(--fv-muted);
+            line-height: 1.5;
+            animation: joyDecRise 0.75s 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .half-year-usual .price-usual-strike {
+            color: inherit;
+            font-weight: 700;
+            text-decoration: line-through;
+            text-decoration-thickness: 1px;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo .half-year-price-hero {
+            order: 4;
+            display: block;
+            width: 100%;
+            min-width: 0;
+            padding: 0;
+            margin: 0;
+            border: 0;
+            background: none;
+            color: var(--fv-red);
+            line-height: 1;
+            overflow: visible;
+            animation: none;
+        }
+        .fv-stage--dec-premium .half-year-price-num {
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            gap: clamp(0.3rem, 1.5cqi, 0.7rem);
+            width: 100%;
+            min-width: 0;
+            margin: 0;
+            padding: 0.2rem 0 0.2rem;
+            border: 0;
+            outline: none;
+            box-shadow: none;
+            white-space: nowrap;
+            will-change: transform, opacity;
+            animation: joyDecPrice 0.95s 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .half-year-price-num::before,
+        .fv-stage--dec-premium .half-year-price-num::after {
+            content: none;
+            position: absolute;
+            left: 50%;
+            top: 52%;
+            width: 4.2rem;
+            height: 4.2rem;
+            margin: 0;
+            border: 2px solid var(--fv-red);
+            border-radius: 50%;
+            pointer-events: none;
+            transform: translate(-50%, -50%) scale(0.35);
+            opacity: 0;
+            z-index: 0;
+        }
+        .fv-stage--dec-premium .half-year-price-num.is-bang::before,
+        .fv-stage--dec-premium .half-year-price-num.is-bang::after {
+            content: "";
+        }
+        .fv-stage--dec-premium .half-year-price-num.is-bang::before {
+            animation: joyDecBangRing 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        .fv-stage--dec-premium .half-year-price-num.is-bang::after {
+            animation: joyDecBangRing 0.7s 0.05s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo .half-year-price {
+            position: relative;
+            z-index: 1;
+            display: block;
+            flex: 0 0 auto;
+            padding: 0;
+            margin: 0;
+            border: 0;
+            font-family: "Inter Tight", Inter, "Helvetica Neue", Arial, sans-serif;
+            font-size: clamp(4.2rem, 26vw, 9.2rem);
+            font-size: clamp(4.2rem, 29cqi, 9.2rem);
+            font-weight: 900;
+            font-style: normal;
+            font-variant-numeric: lining-nums tabular-nums;
+            letter-spacing: -0.045em;
+            line-height: 0.95;
+            color: var(--fv-red);
+            text-shadow: none;
+            -webkit-text-stroke: 0;
+            transform: none;
+            background: none;
+            -webkit-text-fill-color: currentColor;
+            text-decoration: none;
+            box-shadow: none;
+            transform-origin: center bottom;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo .half-year-price.is-bang {
+            animation: joyDecBangPop 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo .half-year-yen.is-bang {
+            animation: joyDecBangPop 0.48s 0.02s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .fv-price-suffix {
+            position: relative;
+            z-index: 1;
+            flex: 0 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.28rem;
+            padding-bottom: clamp(0.35rem, 2.2cqi, 0.7rem);
+            border: 0;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo .half-year-yen {
+            display: block;
+            font-family: inherit;
+            font-size: clamp(1.4rem, 7cqi, 2.3rem);
+            font-weight: 900;
+            color: var(--fv-red);
+            margin: 0;
+            padding: 0;
+            line-height: 1;
+            letter-spacing: 0;
+            text-shadow: none;
+            -webkit-text-stroke: 0;
+            background: none;
+            -webkit-text-fill-color: currentColor;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo .half-year-unit {
+            order: initial;
+            display: block;
+            margin: 0;
+            padding: 0;
+            font-size: clamp(0.61rem, 2.6cqi, 0.78rem);
+            font-weight: 700;
+            line-height: 1.25;
+            letter-spacing: 0;
+            text-indent: 0;
+            color: var(--fv-ink);
+        }
+        .fv-stage.fv-stage--dec-premium .app-join-hero {
+            margin: clamp(2.95rem, 10cqi, 4rem) 0 0;
+            opacity: 1;
+            transform: none;
+            animation: joyDecRise 0.8s 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        .fv-stage--dec-premium .app-join-hero__choice {
+            gap: 1.25rem;
+        }
+        .fv-stage--dec-premium .perk-soft-link {
+            margin-top: 1.25rem;
+        }
+        .fv-stage--dec-premium .app-join-hero__hint {
+            display: none !important;
+        }
+        @keyframes joyDecRise {
+            from { opacity: 0; transform: translateY(18px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes joyDecPrice {
+            from { opacity: 0; transform: translateY(24px) scale(0.97); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        @keyframes joyDecSep {
+            from { opacity: 0; transform: scaleX(0); }
+            to { opacity: 0.7; transform: scaleX(1); }
+        }
+        @keyframes joyDecBangPop {
+            0% { transform: scale(1); }
+            28% { transform: scale(1.16); }
+            58% { transform: scale(0.95); }
+            100% { transform: scale(1); }
+        }
+        @keyframes joyDecBangRing {
+            0% {
+                opacity: 0.7;
+                transform: translate(-50%, -50%) scale(0.28);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(2.6);
+            }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .fv-stage--dec-premium .half-year-main,
+            .fv-stage--dec-premium .half-year-main *,
+            .fv-stage--dec-premium .app-join-hero {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+        /* 極小幅: 価格のはみ出し防止 */
+        @media (max-width: 360px) {
+            .fv-stage--dec-premium .half-year-price-num {
+                gap: 0.2rem;
+            }
+            .fv-stage--dec-premium .fv-brand-kicker {
+                font-size: clamp(1rem, 5.8vw, 1.2rem);
+            }
+            .fv-stage--dec-premium .fv-catch-lead,
+            .fv-stage--dec-premium .fv-catch-sub {
+                font-size: clamp(1.35rem, 7.8vw, 1.7rem);
+            }
+            .fv-stage--dec-premium .hy-m .hy-n {
+                font-size: clamp(1.85rem, 11vw, 2.3rem);
+            }
+            .fv-stage--dec-premium .price-item--half-year.price-item--solo .half-year-price {
+                font-size: clamp(3.55rem, 27vw, 4.4rem);
+            }
+            .fv-stage--dec-premium .fv-price-suffix {
+                padding-bottom: 0.55rem;
+            }
+        }
+        /* 旧オプション特典カード用（12月は非表示） */
+        .price-item--option-hero {
+            display: none;
         }
         .option-hero-main {
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
-            gap: 0.55rem;
+            gap: 0.5rem;
             width: 100%;
         }
         .option-hero-catch {
             margin: 0;
-            font-size: var(--text-body);
+            font-size: clamp(1.05rem, 4.2vw, 1.28rem);
             font-weight: 800;
-            letter-spacing: 0.06em;
+            letter-spacing: 0.04em;
             color: #111111;
             line-height: 1.4;
         }
         .option-hero-sub {
-            margin: 0 0 0.45rem;
-            font-size: var(--text-body);
-            font-weight: 700;
+            margin: 0.42rem 0 0;
+            font-size: 0.84rem;
+            font-weight: 800;
             letter-spacing: 0.02em;
-            color: var(--gray-700);
+            color: #444444;
             line-height: 1.45;
-            max-width: 18em;
+            max-width: none;
+        }
+        a.option-hero-sub {
+            color: #333333;
+            text-decoration: underline;
+            text-underline-offset: 0.22em;
+            text-decoration-thickness: 1px;
+        }
+        a.option-hero-sub:hover,
+        a.option-hero-sub:focus-visible {
+            color: #C21632;
         }
         .option-hero-price {
             display: flex;
             flex-direction: row;
-            align-items: baseline;
+            align-items: center;
             justify-content: center;
-            gap: 0.28rem;
+            gap: 0.45rem;
             white-space: nowrap;
         }
         .option-hero-month {
-            font-size: clamp(1.35rem, 5.5vw, 1.75rem);
+            display: inline-flex;
+            align-items: flex-end;
+            font-size: clamp(1.42rem, 6vw, 1.85rem);
             font-weight: 900;
             color: #111111;
-            letter-spacing: 0.04em;
+            letter-spacing: 0;
             line-height: 1;
+            transform: translateY(0.18em);
+        }
+        .option-hero-month .hy-n {
+            font-size: 1em;
+            font-weight: 900;
+            line-height: 0.88;
+            font-variant-numeric: tabular-nums;
+        }
+        .option-hero-month .hy-u {
+            font-size: 0.5em;
+            font-weight: 800;
+            line-height: 1;
+            margin-left: 0.05em;
+            transform: translateY(0.04em);
+        }
+        .option-hero-month .hy-amp {
+            font-size: 0.42em;
+            font-weight: 800;
+            line-height: 1;
+            margin: 0 0.12em 0.1em;
         }
         .option-hero-arrow {
-            font-size: clamp(1.2rem, 5vw, 1.55rem);
+            display: inline-flex;
+            align-items: center;
+            font-size: clamp(1.35rem, 5.4vw, 1.75rem);
             font-weight: 900;
             color: var(--gray-500);
             line-height: 1;
+            transform: translateY(0.22em);
+        }
+        .option-hero-amount {
+            display: inline-flex;
+            align-items: baseline;
         }
         .option-hero-zero {
             font-size: var(--num-zero);
             font-weight: 900;
             letter-spacing: -0.04em;
-            line-height: 0.95;
+            line-height: 0.9;
             color: #C21632;
         }
         .option-hero-yen {
-            font-size: clamp(1.15rem, 4.5vw, 1.55rem);
+            font-size: clamp(1.35rem, 5.2vw, 1.85rem);
             font-weight: 900;
             color: #C21632;
             line-height: 1;
@@ -711,7 +1273,7 @@
             .price-item .price-display-center { order: 2; min-height: 0; max-width: 100%; justify-self: center; }
             .price-item--half-year {
                 --hy-pad-x: 0.4rem;
-                padding: 1.15rem var(--hy-pad-x) 1.85rem;
+                padding: 0.95rem var(--hy-pad-x) 1.3rem;
             }
         }
         .price-item .label .note .period-inline {
@@ -866,10 +1428,10 @@
             line-height: 1.5;
         }
         .monthly-fee {
-            padding: 0.75rem 1.1rem 0.95rem;
+            padding: 0.15rem 0.2rem 0.1rem;
             text-align: center;
-            background: #ffffff;
-            border-top: 1px solid var(--gray-200);
+            background: transparent;
+            border-top: none;
         }
         .join-fee-toggle {
             display: inline-flex;
@@ -910,7 +1472,7 @@
         .join-fee-details {
             display: none;
             margin-top: 0.7rem;
-            padding: 0;
+            padding: 0 0 0.45rem;
             border: none;
             background: transparent;
             text-align: left;
@@ -927,12 +1489,14 @@
             display: flex;
             flex-direction: column;
             align-items: stretch;
-            gap: 0;
+            gap: 0.85rem;
         }
         .join-fee-card {
             padding: 0.75rem 0.85rem 0.7rem;
-            border: 1px solid #111111;
+            border: 2px solid #111111;
+            border-radius: var(--lp-radius);
             background: #ffffff;
+            box-shadow: var(--lp-lip);
         }
         .join-fee-card__head {
             display: flex;
@@ -1094,11 +1658,11 @@
             box-shadow: none;
         }
 
-        /* 枠カード（STEPは区切る／全体はフラット） */
+        /* 枠カード（角丸＋立体の縁取り） */
         .lp-framed {
             background: #fff;
             border: none;
-            border-radius: 0;
+            border-radius: var(--lp-radius);
             box-shadow: none;
             position: relative;
         }
@@ -1106,13 +1670,13 @@
         .how-to-join-container .digital-step-card,
         .condition-card.lp-framed {
             background: #ffffff;
-            border: 1px solid #111111;
-            border-radius: 0;
-            box-shadow: none;
+            border: 2px solid #111111;
+            border-radius: var(--lp-radius);
+            box-shadow: var(--lp-lip), inset 0 1px 0 rgba(255, 255, 255, 0.9);
         }
         .condition-card.lp-framed {
             background: #ffffff;
-            border: 1px solid #111111;
+            border: 2px solid #111111;
         }
         .lp-framed--hover {
             transition: none;
@@ -1132,8 +1696,8 @@
             font-weight: 900;
             letter-spacing: 0.1em;
             padding: 7px 18px;
-            border-radius: 0;
-            border: none;
+            border-radius: 999px;
+            border: 2px solid #111111;
             margin: 0;
             white-space: nowrap;
             box-shadow: none;
@@ -1165,7 +1729,7 @@
             width: 100%;
         }
         .perk-soft-link {
-            margin: 0.65rem auto 0;
+            margin: 0.85rem auto 0.15rem;
             width: 100%;
             text-align: center;
             font-size: 0.76rem;
@@ -1185,22 +1749,13 @@
         .app-join-hero {
             width: 100%;
             box-sizing: border-box;
-            margin: 1.25rem 0 0;
-            padding: 1.2rem 1.1rem 1.15rem;
-            border: 2px solid #111111;
-            background: #ffffff;
+            margin: 0.55rem 0 0;
+            padding: 0;
+            border: none;
+            background: transparent;
             position: relative;
-            overflow: hidden;
+            overflow: visible;
             text-align: center;
-        }
-        .app-join-hero::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 3px;
-            background: #C21632;
         }
         .app-join-hero__title {
             margin: 0 0 0.75rem;
@@ -1215,7 +1770,7 @@
             grid-template-columns: 1fr 1fr;
             align-items: stretch;
             gap: 0;
-            margin: 0 0 1rem;
+            margin: 0.55rem 0 0;
             border: 1px solid #111111;
             background: #ffffff;
         }
@@ -1225,7 +1780,7 @@
             align-items: center;
             justify-content: center;
             gap: 0.28rem;
-            padding: 0.7rem 0.55rem;
+            padding: 0.48rem 0.4rem;
             font-size: clamp(0.78rem, 3.2vw, 0.9rem);
             font-weight: 900;
             letter-spacing: 0.02em;
@@ -1248,30 +1803,108 @@
             0%, 100% { transform: scale(1); opacity: 1; }
             50% { transform: scale(1.12); opacity: 0.85; }
         }
+        .app-join-hero__hint {
+            margin: 0 0 0.7rem;
+            font-size: clamp(0.78rem, 3.1vw, 0.88rem);
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            color: #555555;
+            line-height: 1.3;
+        }
+        .app-join-hero__choice {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.2rem;
+        }
         .app-join-hero__btn {
             position: relative;
             display: flex;
+            flex-direction: row;
             align-items: center;
-            justify-content: center;
-            gap: 0.45rem;
+            justify-content: flex-start;
+            gap: 0.75rem;
             width: 100%;
             box-sizing: border-box;
-            padding: 1.05rem 1rem;
+            margin: 0;
+            min-height: 5.35rem;
+            padding: 1rem 0.85rem 1.05rem 1rem;
             background: #C21632;
             color: #ffffff;
-            font-size: clamp(0.95rem, 3.8vw, 1.08rem);
+            font-size: inherit;
             font-weight: 900;
             letter-spacing: 0.06em;
             text-decoration: none;
-            border: 1px solid #C21632;
+            text-align: left;
+            border: none;
+            border-radius: var(--lp-radius);
             overflow: hidden;
-            transition: filter 0.2s ease, transform 0.2s ease;
+            box-shadow: 0 6px 0 #8B1024;
+            transition: filter 0.2s ease, transform 0.12s ease, box-shadow 0.12s ease;
+        }
+        .app-join-hero__btn--trial {
+            background: #ffffff;
+            color: #111111;
+            border: 2px solid #111111;
+            box-shadow: 0 5px 0 #111111;
+        }
+        .app-join-hero__btn--trial::after {
+            display: none;
+        }
+        .app-join-hero__btn--trial .app-join-hero__btn-icon {
+            background: #C21632;
+            color: #ffffff;
+        }
+        .app-join-hero__btn--trial .app-join-hero__btn-go {
+            color: #111111;
+            opacity: 0.45;
+        }
+        .app-join-hero__btn--trial .app-join-hero__btn-copy {
+            flex-direction: row;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .app-join-hero__free {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.2em 0.55em 0.18em;
+            background: #C21632;
+            color: #ffffff;
+            font-size: clamp(0.62rem, 2.5vw, 0.7rem);
+            font-weight: 900;
+            letter-spacing: 0.14em;
+            line-height: 1;
+            border-radius: 999px;
+            flex-shrink: 0;
+        }
+        .app-join-hero__btn-copy {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.12rem;
+            position: relative;
+            z-index: 1;
+            flex: 1;
+            min-width: 0;
+        }
+        .app-join-hero__btn-main {
+            font-size: clamp(1.18rem, 5.2vw, 1.38rem);
+            font-weight: 900;
+            letter-spacing: 0.08em;
+            line-height: 1.15;
+        }
+        .app-join-hero__btn-sub {
+            font-size: clamp(0.7rem, 2.8vw, 0.8rem);
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            line-height: 1.2;
+            opacity: 0.88;
         }
         .app-join-hero__btn::after {
             content: '';
             position: absolute;
             inset: 0;
-            background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,0.28) 50%, transparent 65%);
+            background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,0.22) 50%, transparent 65%);
             transform: translateX(-130%);
             animation: appJoinSheen 2.6s ease-in-out 0.4s infinite;
             pointer-events: none;
@@ -1282,16 +1915,55 @@
         }
         .app-join-hero__btn:hover {
             filter: brightness(1.06);
-            transform: translateY(-1px);
         }
-        .app-join-hero__btn i {
-            font-size: 1.25rem;
+        .app-join-hero__btn:active {
+            transform: translateY(5px);
+            box-shadow: 0 1px 0 #8B1024;
+        }
+        .app-join-hero__btn--trial:hover {
+            filter: none;
+            background: #f7f7f7;
+        }
+        .app-join-hero__btn--trial:active {
+            box-shadow: 0 1px 0 #111111;
+        }
+        .app-join-hero__btn-icon {
+            display: inline-flex;
             position: relative;
             z-index: 1;
+            flex-shrink: 0;
+            width: 2.55rem;
+            height: 2.55rem;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.55rem;
+            border-radius: 10px;
+            background: rgba(255,255,255,0.16);
         }
-        .app-join-hero__btn span {
+        .app-join-hero__tap {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.12rem;
             position: relative;
             z-index: 1;
+            flex-shrink: 0;
+            margin-left: auto;
+            min-width: 2.7rem;
+            font-size: 0.62rem;
+            font-weight: 900;
+            letter-spacing: 0.1em;
+            line-height: 1;
+            opacity: 0.92;
+        }
+        .app-join-hero__tap i {
+            font-size: 1.4rem;
+            line-height: 1;
+        }
+        .app-join-hero__btn--trial .app-join-hero__tap {
+            color: #111111;
+            opacity: 0.72;
         }
         .app-join-hero__cta-label {
             margin: 0 0 0.7rem;
@@ -1347,13 +2019,15 @@
         .options-unified-section {
             width: 100%;
             max-width: var(--container-max-width);
-            margin: 1.25rem auto 0;
+            margin: 1.25rem auto 0.55rem;
+            scroll-margin-top: calc(3.2rem + env(safe-area-inset-top));
         }
         .options-unified-inner {
-            border-radius: 0;
+            border-radius: var(--lp-radius);
             overflow: hidden;
             background: #ffffff;
-            border: 1px solid #111111;
+            border: 2px solid #111111;
+            box-shadow: var(--lp-lip);
         }
         .options-fold-toggle {
             position: relative;
@@ -1709,7 +2383,7 @@
         .notice-title-v22 { font-size: 1.75rem; font-weight: 900; color: var(--brand); margin-bottom: 25px; display: flex; align-items: center; justify-content: center; }
         .notice-title-v22::before, .notice-title-v22::after { content: ''; flex: 1; height: 2px; background: var(--brand); opacity: 0.3; margin: 0 15px; }
         .notice-warning-v22 { display: block; font-size: 0.85rem; font-weight: 900; color: #fff; background: var(--brand-red); padding: 15px; border-radius: 0; margin-top: 20px; }
-        .cta-button-video { display: inline-flex; align-items: center; gap: 8px; background: #111111; color: #ffffff; font-weight: 900; padding: 14px 28px; border-radius: 0; text-decoration: none; margin-top: 25px; transition: filter 0.2s; font-size: 0.95rem; }
+        .cta-button-video { display: inline-flex; align-items: center; gap: 8px; background: #111111; color: #ffffff; font-weight: 900; padding: 14px 28px; border-radius: var(--lp-radius); border: 2px solid #111111; box-shadow: var(--lp-lip); text-decoration: none; margin-top: 25px; transition: filter 0.2s; font-size: 0.95rem; }
 
         .bonus-section-red { display: block; text-decoration: none; background: #fff; border: 4px solid var(--brand); border-radius: var(--radius-lg); padding: 35px 20px; margin: 40px auto 0; width: 95%; text-align: center; transition: 0.3s; }
         .bonus-section-red:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,0.12); }
@@ -1718,14 +2392,15 @@
         .access-section-wrap {
             width: 100%;
             max-width: var(--container-max-width);
-            margin: 1.25rem auto 2.5rem;
+            margin: 0.85rem auto 1.1rem;
         }
         .access-section {
             margin: 0;
-            border-radius: 0;
+            border-radius: var(--lp-radius);
             overflow: hidden;
-            border: 1px solid #111111;
+            border: 2px solid #111111;
             background: #ffffff;
+            box-shadow: var(--lp-lip);
         }
         .access-pad {
             padding: 1.15rem 1.1rem;
@@ -1748,7 +2423,7 @@
         .access-photo {
             display: block;
             width: 100%;
-            border-radius: 0;
+            border-radius: 12px;
             box-shadow: none;
         }
         .access-store-name {
@@ -1776,7 +2451,7 @@
             margin-top: 2px;
         }
         .access-map-cta {
-            padding: 1.15rem 1.1rem;
+            padding: 1.15rem 1.1rem 1.5rem;
             border-bottom: 1px solid #111111;
             background: #ffffff;
             text-align: center;
@@ -1794,9 +2469,9 @@
             font-weight: 900;
             text-decoration: none;
             padding: 0.95rem 1rem;
-            border-radius: 0;
-            border: 1px solid #111111;
-            box-shadow: none;
+            border-radius: var(--lp-radius);
+            border: 2px solid #111111;
+            box-shadow: var(--lp-lip);
             transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
             text-align: left;
             position: relative;
@@ -1816,7 +2491,7 @@
             filter: none;
             background: #111111;
             color: #ffffff;
-            box-shadow: none;
+            box-shadow: var(--lp-lip);
         }
         .access-map-btn:hover .access-map-btn__icon {
             background: #C21632;
@@ -1880,7 +2555,7 @@
         .facilities-grid img {
             width: 45px;
             margin: 0 auto 10px;
-            border-radius: 0;
+            border-radius: 10px;
             object-fit: cover;
             filter: none;
         }
@@ -1970,8 +2645,8 @@
         }
         .gold-metallic-banner {
             --banner-font: 0.75rem;
-            --banner-divider-h: 0.7rem;
-            --banner-sep-gap: 0.55rem;
+            --banner-divider-h: 0.82rem;
+            --banner-sep-gap: 0.45rem;
         }
         .gold-metallic-banner .banner-bar {
             position: relative;
@@ -1981,8 +2656,8 @@
             width: 100%;
             max-width: 960px;
             margin: 0 auto;
-            min-height: 36px;
-            padding: 0 0.65rem;
+            min-height: 40px;
+            padding: 0.12rem 0.5rem;
         }
         .hero-first-view {
             padding-top: 7.25rem;
@@ -3222,10 +3897,10 @@
 
         .banner-capacity-num {
             display: inline;
-            margin: 0 0.06em;
+            margin: 0 0.04em;
             font: inherit;
             font-weight: 900;
-            color: #C21632;
+            color: #111111;
         }
         .gold-metallic-banner .banner-inner {
             display: inline-flex;
@@ -3242,7 +3917,7 @@
             font-weight: 800;
             letter-spacing: 0.03em;
             line-height: 1;
-            color: #333333;
+            color: #111111;
         }
         .gold-metallic-banner .lang-switcher {
             position: relative;
@@ -3261,12 +3936,13 @@
             min-height: 0;
             height: auto;
             background: transparent !important;
-            color: #333333;
+            color: #111111;
             border: none !important;
             box-shadow: none;
             border-radius: 0;
             white-space: nowrap;
-            transform: translateY(-1px);
+            transform: none;
+            cursor: pointer;
         }
         .gold-metallic-banner .lang-switcher__btn:hover {
             background: transparent;
@@ -3276,34 +3952,37 @@
             font: inherit;
             font-weight: 800;
             letter-spacing: inherit;
-            color: #666666;
+            color: #111111;
             line-height: 1;
         }
         .gold-metallic-banner .lang-switcher__sep {
-            font: inherit;
-            opacity: 0.4;
-            font-weight: 700;
-            line-height: 1;
+            display: none;
         }
         .gold-metallic-banner .lang-switcher__current {
             font-size: inherit !important;
             font-weight: 900;
             color: #111111;
             line-height: 1;
+            text-decoration: underline;
+            text-underline-offset: 0.16em;
+            text-decoration-thickness: 1px;
         }
         .gold-metallic-banner .lang-switcher__caret {
-            font-size: 0.55em;
-            opacity: 0.55;
+            font-size: 0.72em;
+            opacity: 1;
+            color: #111111;
             line-height: 1;
-            position: relative;
-            top: -0.06em;
+            position: static;
+            top: auto;
+            margin-left: 0.02em;
         }
         .gold-metallic-banner .lang-switcher__menu {
             top: calc(100% + 0.35rem);
             right: 0;
             min-width: 9.5rem;
-            border-radius: 0;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+            border-radius: var(--lp-radius);
+            box-shadow: var(--lp-lip);
+            border: 2px solid #111111;
         }
         .banner-period-dates {
             flex: 0 0 auto;
@@ -3348,28 +4027,32 @@
         }
         .banner-remaining-inline {
             display: inline-flex;
-            align-items: center;
+            align-items: baseline;
             gap: 0;
+            padding: 0;
+            border: none;
             white-space: nowrap;
+            color: #C21632;
         }
         .banner-remaining-inline [data-i18n="banner.remainingPrefix"] {
             font: inherit;
             font-weight: 800;
-            color: inherit;
+            color: #C21632;
         }
         .banner-remaining-inline .highlight-num {
-            font: inherit;
+            font-size: 1.42em;
             font-weight: 900;
             color: #C21632;
-            line-height: 1;
+            line-height: 0.9;
             min-width: 0;
-            margin: 0 0.04em;
+            margin: 0 0.06em;
             text-align: center;
+            font-variant-numeric: tabular-nums;
         }
         .banner-remaining-inline .remaining-unit {
             font: inherit;
             font-weight: 800;
-            color: inherit;
+            color: #C21632;
         }
 
         .hero-price-card {
@@ -3562,12 +4245,12 @@
             }
             .gold-metallic-banner {
                 --banner-font: 0.84rem;
-                --banner-divider-h: 0.78rem;
-                --banner-sep-gap: 0.7rem;
+                --banner-divider-h: 0.88rem;
+                --banner-sep-gap: 0.65rem;
             }
             .gold-metallic-banner .banner-bar {
-                min-height: 38px;
-                padding: 0 0.85rem;
+                min-height: 44px;
+                padding: 0.16rem 0.85rem;
             }
         }
 
@@ -3579,10 +4262,10 @@
             }
         }
 
-        @media (max-width: 380px) {
+        @media (max-width: 440px) {
             .gold-metallic-banner {
-                --banner-font: 0.6875rem;
-                --banner-sep-gap: 0.42rem;
+                --banner-font: 0.72rem;
+                --banner-sep-gap: 0.28rem;
             }
             .gold-metallic-banner .lang-switcher__label,
             .gold-metallic-banner .lang-switcher__sep {
@@ -3595,6 +4278,7 @@
             .mild-fade-in { animation: none !important; opacity: 1 !important; transform: none !important; }
             .reveal-up { opacity: 1 !important; transform: none !important; transition: none !important; }
             .cta-emphasis:hover, .cta-emphasis:focus-visible { transform: none; }
+            .app-join-hero__btn:hover, .app-join-hero__btn:active { transform: none; }
             .facilities-grid img { filter: none; }
             .lp-o-countdown-sep { animation: none !important; opacity: 1 !important; }
             .mid-list-total-block,
@@ -3731,25 +4415,42 @@
         .digital-step-card,
         .condition-card,
         .option-card-3d {
-            border-radius: 0 !important;
+            border-radius: var(--lp-radius) !important;
         }
         .access-section.lp-framed,
         .how-to-join-container .lp-framed {
-            border: 1px solid #111111 !important;
-            box-shadow: none !important;
+            border: 2px solid #111111 !important;
+            box-shadow: var(--lp-lip) !important;
         }
         .condition-card.lp-framed {
-            border: 1px solid #111111 !important;
+            border: 2px solid #111111 !important;
             background: #ffffff !important;
-            box-shadow: none !important;
+            box-shadow: var(--lp-lip), inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
         }
-        .lp-frame-badge { border-radius: 0 !important; }
+        .lp-frame-badge { border-radius: 999px !important; }
 
         .campaign-price-chip {
-            border-radius: 4px !important;
+            border-radius: 999px !important;
             background: #ffffff !important;
             color: #C21632 !important;
             border: 2px solid #C21632 !important;
+        }
+        .price-item--half-year,
+        .join-fee-card,
+        .options-unified-inner,
+        .access-section {
+            border-radius: var(--lp-radius) !important;
+            box-shadow: var(--lp-lip) !important;
+        }
+        .fv-stage--dec-premium .price-item--half-year.price-item--solo {
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            background: transparent !important;
+        }
+        .access-map-btn {
+            border: 2px solid #111111 !important;
+            box-shadow: var(--lp-lip) !important;
         }
 
         .fixed-banner .banner-btn.trial {
@@ -3766,26 +4467,31 @@
             box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06), 0 4px 16px rgba(0, 0, 0, 0.04) !important;
             border-bottom: 2px solid #C21632 !important;
         }
-        .banner-capacity-num,
+        .banner-capacity-num {
+            color: #111111 !important;
+        }
         .banner-remaining-inline .highlight-num {
             color: #C21632 !important;
         }
         .cta-button-video {
             background: #111111 !important;
             color: #ffffff !important;
-            border-radius: 0 !important;
+            border-radius: var(--lp-radius) !important;
+            box-shadow: var(--lp-lip) !important;
         }
         .step-action-btn,
         .btn-gold-flat,
         .btn-red-flat,
-        .access-map-btn,
+        .access-map-btn {
+            border-radius: var(--lp-radius) !important;
+        }
         .notice-warning-v22,
         .banner-capacity-text,
         .banner-offer,
         .campaign-app-badge,
         .perk-badge,
         .card-badge {
-            border-radius: 0 !important;
+            border-radius: 999px !important;
         }
 
         .lp-opening {
@@ -3801,12 +4507,12 @@
     </style>
 </head>
 
-<body class="banner-hidden">
+<body>
 
 <div class="gold-metallic-banner" id="top-capacity-banner">
     <div class="banner-bar">
         <div class="banner-inner" aria-live="polite">
-            <span class="banner-segment banner-deadline" data-i18n="banner.deadline">10/16(金)まで</span>
+            <span class="banner-segment banner-deadline" data-i18n="banner.deadline">12/25(金)まで</span>
             <span class="banner-sep" aria-hidden="true"></span>
             <span class="banner-segment banner-capacity-text" data-i18n-html="banner.capacity">先着<span class="banner-capacity-num">30</span>名様限定</span>
             <span class="banner-sep" aria-hidden="true"></span>
@@ -3842,228 +4548,145 @@
 <div class="lp-wrapper">
 
     <!-- プラン詳細セクション -->
-    <section class="plan-selection-section reveal-up py-4">
+    <section class="plan-selection-section py-4">
         <div class="plan-container-wrapper">
-            <div class="price-showcase">
-                <div class="price-list">
-                    <!-- キャンペーン特典: 9月会費無料 -->
-                    <div class="price-item price-item--option-hero">
-                        <div class="option-hero-main">
-                            <p class="option-hero-catch" data-i18n="pricing.augustFeeCatch">月会費</p>
-                            <div class="option-hero-price">
-                                <span class="option-hero-month" data-i18n="pricing.augustFeeMonth">9月</span>
-                                <span class="option-hero-arrow" aria-hidden="true">→</span>
-                                <span class="option-hero-zero font-impact">0</span><span class="option-hero-yen font-impact" data-i18n="pricing.yen">円</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- キャンペーン特典: 対象月を列挙してから価格 -->
-                    <div class="price-item price-item--half-year">
-                        <div class="half-year-main">
-                            <p class="half-year-catch" data-i18n="hero.halfYearCatch">6ヶ月間月会費</p>
-                            <p class="half-year-period">
-                                <span class="half-year-price-prefix" data-i18n="pricing.eachMonth">各月</span>
-                                <span class="half-year-months" data-i18n="pricing.monthsList">10月・11月・12月・2027年1月・2月・3月</span>
-                            </p>
-                            <div class="half-year-price-hero">
-                                <span class="half-year-price-num"><span class="half-year-price font-impact">2,990</span><span class="half-year-yen font-impact" data-i18n="pricing.yen">円</span></span>
-                            </div>
-                            <p class="half-year-unit" data-i18n="pricing.halfYearTaxNote">3,289円税込</p>
-                        </div>
-                    </div>
-
-                    <!-- キャンペーン特典: オプション（半年間値引きと同型） -->
-                    <div class="price-item price-item--option-hero">
-                        <div class="option-hero-main">
-                            <p class="option-hero-catch" data-i18n="pricing.optionCatch">有料オプション契約</p>
-                            <p class="option-hero-sub" id="campaign-option-label" data-i18n="pricing.optionLabel">合計・月1万円以上のサービスがすべて</p>
-                            <div class="option-hero-price">
-                                <span class="option-hero-month" data-i18n="pricing.optionMonth">9・10月</span>
-                                <span class="option-hero-arrow" aria-hidden="true">→</span>
-                                <span class="option-hero-zero font-impact">0</span><span class="option-hero-yen font-impact" data-i18n="pricing.yen">円</span>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-
-                <div class="monthly-fee" id="monthly-fee-block">
-                    <button type="button" class="join-fee-toggle" id="join-fee-toggle" aria-expanded="false" aria-controls="join-fee-details">
-                        <span class="join-fee-toggle__label" data-i18n="pricing.joinFeeToggle">初回と今後の料金</span>
-                        <i class="ph-bold ph-caret-down" aria-hidden="true"></i>
-                    </button>
-                    <div class="join-fee-details" id="join-fee-details">
-                        <div class="join-fee-flow">
-                            <div class="join-fee-card">
-                                <div class="join-fee-card__head">
-                                    <p class="join-fee-card__title" data-i18n="pricing.joinNowTitle">今月の料金（今日入会の場合）</p>
-                                    <span class="join-fee-card__step" aria-hidden="true">1</span>
-                                </div>
-                                <div class="join-fee-row">
-                                    <span class="join-fee-row__label">
-                                        <span id="join-fee-month-label">9月会費</span>
-                                        <small id="join-fee-month-note">日割</small>
+            <div class="fv-stage fv-stage--dec-premium">
+                <div class="price-showcase">
+                    <div class="price-list">
+                        <div class="price-item price-item--half-year price-item--solo">
+                            <div class="half-year-main">
+                                <p class="fv-brand-kicker" data-i18n-html="hero.brandKicker"><span class="fv-brand-kicker__name">JOYFIT24経堂クリスマス</span><span class="fv-brand-kicker__mark">限定</span></p>
+                                <p class="fv-urgency" data-i18n-html="hero.fvUrgency"><span class="fv-urgency__deadline">12/25(金)まで</span><span class="fv-urgency__sep" aria-hidden="true">·</span><span class="fv-urgency__cap">先着30名</span><span class="fv-urgency__sep" aria-hidden="true">·</span><span class="fv-urgency__left">残り<span class="dynamic-remaining-count">--</span>名</span></p>
+                                <p class="half-year-catch" data-i18n-html="hero.halfYearCatch"><span class="fv-catch-lead">3ヶ月間</span><span class="fv-catch-sub">月会費</span></p>
+                                <p class="half-year-period half-year-period--tri">
+                                    <span class="hy-months-flow" aria-label="12月・1月・2月">
+                                        <span class="hy-m"><span class="hy-n">12</span><span class="hy-u">月</span></span>
+                                        <span class="hy-sep" aria-hidden="true"></span>
+                                        <span class="hy-m"><span class="hy-n">1</span><span class="hy-u">月</span></span>
+                                        <span class="hy-sep" aria-hidden="true"></span>
+                                        <span class="hy-m"><span class="hy-n">2</span><span class="hy-u">月</span></span>
                                     </span>
-                                    <span class="join-fee-row__value"><span id="join-fee-month">--</span>円</span>
+                                </p>
+                                <p class="half-year-usual" data-i18n-html="pricing.usualMonthly">通常 <span class="price-usual-strike">9,350</span>円（税込）／月</p>
+                                <div class="half-year-price-hero">
+                                    <span class="half-year-price-num">
+                                        <span class="half-year-price font-impact" id="fv-campaign-price" data-price-target="3300">3<span class="fv-price-comma">,</span>300</span>
+                                        <span class="fv-price-suffix">
+                                            <span class="half-year-yen font-impact" data-i18n="pricing.yen">円</span>
+                                            <span class="half-year-unit" data-i18n="pricing.halfYearTaxNote">（税込）／月</span>
+                                        </span>
+                                    </span>
                                 </div>
-                                <div class="join-fee-row">
-                                    <span class="join-fee-row__label" data-i18n="pricing.initialFeeLabel">初期費用</span>
-                                    <span class="join-fee-row__value"><span id="join-fee-initial">5,500</span>円</span>
-                                </div>
-                                <div class="join-fee-row join-fee-row--total">
-                                    <span class="join-fee-row__label" id="join-fee-total-label">今月の合計</span>
-                                    <span class="join-fee-row__value"><span id="dynamic-total-price">--</span>円</span>
-                                </div>
-                            </div>
-
-                            <div class="join-fee-arrow" aria-hidden="true"><i class="ph-bold ph-caret-down"></i></div>
-
-                            <div class="join-fee-card">
-                                <div class="join-fee-card__head">
-                                    <p class="join-fee-card__title" data-i18n="pricing.futureBillingTitle">今後の月会費</p>
-                                    <span class="join-fee-card__step" aria-hidden="true">2</span>
-                                </div>
-                                <div class="join-fee-row join-fee-row--future">
-                                    <span class="join-fee-row__label" data-i18n="pricing.campaignPeriodFee">〜2027年3月</span>
-                                    <span class="join-fee-row__value">3,289円<span class="join-fee-plus" data-i18n="pricing.plusOption">＋オプション</span></span>
-                                </div>
-                                <div class="join-fee-row join-fee-row--future">
-                                    <span class="join-fee-row__label" data-i18n="pricing.afterFeb2027">2027年4月〜</span>
-                                    <span class="join-fee-row__value">9,350円<span class="join-fee-plus" data-i18n="pricing.plusOption">＋オプション</span></span>
-                                </div>
-                            </div>
-
-                            <div class="join-fee-arrow" aria-hidden="true"><i class="ph-bold ph-caret-down"></i></div>
-
-                            <div class="join-fee-must">
-                                <span class="join-fee-must__label" data-i18n="pricing.mustStayLabel">継続必須</span>
-                                <span class="join-fee-must__sep" aria-hidden="true">｜</span>
-                                <strong class="join-fee-must__until" data-i18n="pricing.mustStayUntil">2027年4月末まで</strong>
+                                <p class="xmas-plus xmas-plus--v5"><span class="xmas-plus__lead"><span class="xmas-plus__tag">さらに</span></span><span class="xmas-plus__row"><span class="xmas-plus__main">初期費用<b>0</b><span class="xmas-plus__yen">円</span></span><span class="xmas-plus__tax">（税込）</span></span><span class="xmas-plus__usual">通常 <s>5,500円</s></span></p>
+                                <p class="xmas-plus-pre" id="xmas-initial-from" hidden>※初期費用0円は 12/19(土)〜12/25(金) のご入会が対象です</p>
                             </div>
                         </div>
                     </div>
+                </div>
+                <div class="app-join-hero">
+                    <div class="app-join-hero__choice">
+                        <a href="https://apps.apple.com/jp/app/joyfit-app/id1492426384" class="app-join-hero__btn app-join-hero__btn--join" id="app-join-cta" data-app-join-link>
+                            <i class="ph-bold ph-device-mobile app-join-hero__btn-icon" aria-hidden="true"></i>
+                            <span class="app-join-hero__btn-copy">
+                                <span class="app-join-hero__btn-main" data-i18n="steps.step2Btn">今すぐ入会</span>
+                                <span class="app-join-hero__btn-sub" data-i18n="steps.step2BtnSub">APPで最短5分</span>
+                            </span>
+                            <span class="app-join-hero__tap"><i class="ph-bold ph-hand-tap" aria-hidden="true"></i><span data-i18n="steps.tap">タップ</span></span>
+                        </a>
+                        <a href="https://24-kyodo-freetrial.vercel.app/" class="app-join-hero__btn app-join-hero__btn--trial" id="trial-cta" target="_blank" rel="noopener noreferrer">
+                            <i class="ph-bold ph-person-simple-walk app-join-hero__btn-icon" aria-hidden="true"></i>
+                            <span class="app-join-hero__btn-copy">
+                                <span class="app-join-hero__free" data-i18n="steps.trialFree">無料</span>
+                                <span class="app-join-hero__btn-main" data-i18n="steps.trialBtn">見学・体験</span>
+                            </span>
+                            <span class="app-join-hero__tap"><i class="ph-bold ph-hand-tap" aria-hidden="true"></i><span data-i18n="steps.tap">タップ</span></span>
+                        </a>
+                    </div>
+                    <p class="perk-soft-link">
+                        <a href="https://24kyodo-special-plan.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="steps.step1SoftLink">紹介・学割・移籍などの追加特典はこちら</a>
+                    </p>
                 </div>
             </div>
 
-            <!-- 入会CTA（価格の直後） -->
-            <div class="app-join-hero reveal-up">
-                <div class="app-join-hero__points">
-                    <span class="app-join-hero__point"><i class="ph-bold ph-timer" aria-hidden="true"></i><span data-i18n="steps.joinPointFast">最短5分で完了</span></span>
-                    <span class="app-join-hero__point"><i class="ph-bold ph-person-simple-walk" aria-hidden="true"></i><span data-i18n="steps.joinPointReady">入会後すぐ使える</span></span>
+            <div class="monthly-fee" id="monthly-fee-block">
+                <button type="button" class="join-fee-toggle" id="join-fee-toggle" aria-expanded="false" aria-controls="join-fee-details">
+                    <span class="join-fee-toggle__label" data-i18n="pricing.joinFeeToggle">初回と今後の料金</span>
+                    <i class="ph-bold ph-caret-down" aria-hidden="true"></i>
+                </button>
+                <div class="join-fee-details" id="join-fee-details">
+                    <div class="join-fee-flow">
+                        <div class="join-fee-card">
+                            <div class="join-fee-card__head">
+                                <p class="join-fee-card__title" data-i18n="pricing.joinNowTitle">今月の料金（今日入会の場合）</p>
+                                <span class="join-fee-card__step" aria-hidden="true">1</span>
+                            </div>
+                            <div class="join-fee-row">
+                                <span class="join-fee-row__label">
+                                    <span id="join-fee-month-label">12月会費</span>
+                                    <small id="join-fee-month-note">日割</small>
+                                </span>
+                                <span class="join-fee-row__value"><span id="join-fee-month">--</span>円<span data-i18n="pricing.taxInclParen">（税込）</span></span>
+                            </div>
+                            <div class="join-fee-row">
+                                <span class="join-fee-row__label" data-i18n="pricing.initialFeeLabel">初期費用</span>
+                                <span class="join-fee-row__value xmas-initial-value"><span class="xmas-initial-from" id="xmas-initial-from-fee" hidden>12/19(土)〜</span><s class="xmas-initial-usual">5,500円</s> <span id="join-fee-initial">0</span>円<span data-i18n="pricing.taxInclParen">（税込）</span></span>
+                            </div>
+                            <div class="join-fee-row join-fee-row--total">
+                                <span class="join-fee-row__label" id="join-fee-total-label">今月の合計</span>
+                                <span class="join-fee-row__value"><span id="dynamic-total-price">--</span>円<span data-i18n="pricing.taxInclParen">（税込）</span></span>
+                            </div>
+                        </div>
+
+                        <div class="join-fee-arrow" aria-hidden="true"><i class="ph-bold ph-caret-down"></i></div>
+
+                        <div class="join-fee-card">
+                            <div class="join-fee-card__head">
+                                <p class="join-fee-card__title" data-i18n="pricing.futureBillingTitle">今後の月会費</p>
+                                <span class="join-fee-card__step" aria-hidden="true">2</span>
+                            </div>
+                            <div class="join-fee-row join-fee-row--future">
+                                <span class="join-fee-row__label" data-i18n="pricing.campaignPeriodFee">〜2027年2月</span>
+                                <span class="join-fee-row__value">3,300円（税込）<span class="join-fee-plus" data-i18n="pricing.plusOption">＋オプション</span></span>
+                            </div>
+                            <div class="join-fee-row join-fee-row--future">
+                                <span class="join-fee-row__label" data-i18n="pricing.afterFeb2027">2027年3月〜</span>
+                                <span class="join-fee-row__value">9,350円（税込）<span class="join-fee-plus" data-i18n="pricing.plusOption">＋オプション</span></span>
+                            </div>
+                        </div>
+
+                        <div class="join-fee-arrow" aria-hidden="true"><i class="ph-bold ph-caret-down"></i></div>
+
+                        <div class="join-fee-must">
+                            <span class="join-fee-must__label" data-i18n="pricing.mustStayLabel">継続必須</span>
+                            <span class="join-fee-must__sep" aria-hidden="true">｜</span>
+                            <strong class="join-fee-must__until" data-i18n="pricing.mustStayUntil">2027年2月末まで</strong>
+                        </div>
+                    </div>
                 </div>
-                <a href="https://apps.apple.com/jp/app/joyfit-app/id1492426384" class="app-join-hero__btn" id="app-join-cta" data-app-join-link>
-                    <i class="ph-bold ph-device-mobile" aria-hidden="true"></i>
-                    <span data-i18n="steps.step2Btn">APPをインストールして今すぐ入会</span>
-                </a>
-                <p class="perk-soft-link">
-                    <a href="https://24kyodo-special-plan.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="steps.step1SoftLink">紹介・学割・移籍などの追加特典はこちら</a>
-                </p>
             </div>
 
             <!-- 条件リスト -->
-            <div class="digital-step-card condition-card lp-framed lp-framed--hover reveal-up">
+            <div class="digital-step-card condition-card lp-framed lp-framed--hover reveal-up" id="conditions">
                 <div class="step-badge red lp-frame-badge lp-frame-badge--brand" data-i18n="conditions.badge">キャンペーン注意事項</div>
                 <div class="condition-list-content">
                     <div class="condition-item">
-                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i><span data-i18n-html="conditions.itemInitial">初期費用5,500円(税込)が入会時発生いたします</span>
+                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i><span data-i18n-html="conditions.item1"><strong class="cond-em">2027年2月末日</strong>までの在籍が必須条件となります</span>
                     </div>
                     <div class="condition-item">
-                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i><span data-i18n-html="conditions.item1"><strong class="cond-em">2027年4月末日</strong>までの在籍が必須条件となります</span>
+                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i><span data-i18n-html="conditions.item2">途中退会された場合、解約金33,000円（税込）が発生いたします</span>
                     </div>
                     <div class="condition-item">
-                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i><span data-i18n-html="conditions.item2">途中退会された場合、解約金33,000円(税込)が発生いたします</span>
+                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i><span data-i18n-html="conditions.item3">8つのオプションは入会時<strong class="cond-em">自動契約</strong>されます。不要な場合は<strong class="cond-em">12月末日まで</strong>に必ず解約をお願いいたします</span>
                     </div>
                     <div class="condition-item">
-                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i><span data-i18n-html="conditions.item3">8つのオプションは入会時<strong class="cond-em">自動契約</strong>されます。不要な場合は<strong class="cond-em">10月末日まで</strong>に必ず解約をお願いいたします</span>
+                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i><span data-i18n-html="conditions.item4"><strong class="cond-em">法人入会</strong>は本キャンペーンの適用外です</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- オプション＋注意事項（折りたたみ） -->
-    <section class="options-unified-section reveal-up" id="options-group-section">
-        <div class="options-unified-inner" id="options-fold">
-            <button type="button" class="options-fold-toggle" id="options-fold-toggle" aria-expanded="false" aria-controls="options-fold-panel">
-                <span class="options-fold-summary">
-                    <span class="options-fold-chips" aria-hidden="true">
-                        <span class="options-fold-chip">自動契約</span>
-                        <span class="options-fold-chip options-fold-chip--zero">9・10月分 0円</span>
-                    </span>
-                    <span class="options-fold-summary-main" data-i18n-html="options.foldTitle"><span class="highlight">8</span>つの自動契約オプション</span>
-                    <span class="options-fold-summary-sub" data-i18n="options.foldSub">内容を見る</span>
-                </span>
-                <span class="options-fold-action">
-                    <span data-i18n="options.foldOpen">詳細</span>
-                    <i class="ph-bold ph-caret-down" aria-hidden="true"></i>
-                </span>
-            </button>
-            <div class="options-fold-panel" id="options-fold-panel">
-            <section class="options-carousel-section">
-                <div class="text-box">
-                    <h2 class="section-title" data-i18n-html="options.freeTitle">
-                        <span class="highlight font-impact">8</span>つの自動契約オプション
-                    </h2>
-                    <p>
-                        <span data-i18n="options.freeIntroPrefix">キャンペーン期間中</span><br><span class="highlight-text" id="campaign-option-highlight">9・10月分が0円</span><span data-i18n="options.freeIntroSuffix">で使い放題！</span><br>
-                        <span class="text-box-note" id="campaign-option-note">※不要な場合は<span id="campaign-option-cancel-deadline">10月末日</span>までに必ず解約をお願いいたします。</span>
-                    </p>
-                </div>
-                <div class="scene">
-                    <div id="card-carousel-free" class="card-carousel"></div>
-                </div>
-                <div class="carousel-nav">
-                    <button type="button" id="carousel-prev-free" aria-label="前の自動契約オプション" data-i18n-aria-label="options.prevFree"><i class="ph-bold ph-caret-left" aria-hidden="true"></i></button>
-                    <button type="button" id="carousel-next-free" aria-label="次の自動契約オプション" data-i18n-aria-label="options.nextFree"><i class="ph-bold ph-caret-right" aria-hidden="true"></i></button>
-                </div>
-            </section>
-
-            <section class="options-carousel-section">
-                <div class="text-box">
-                    <h2 class="section-title" data-i18n-html="options.paidTitle">
-                        <span class="highlight font-impact">3</span>つのキャンペーン外オプション
-                    </h2>
-                    <p style="margin-top: 10px;" data-i18n="options.paidNote">
-                        ※こちらはご希望の方のみ契約いただけます
-                    </p>
-                </div>
-                <div class="scene">
-                    <div id="card-carousel-paid" class="card-carousel"></div>
-                </div>
-                <div class="carousel-nav">
-                    <button type="button" id="carousel-prev-paid" aria-label="前のキャンペーン外オプション" data-i18n-aria-label="options.prevPaid"><i class="ph-bold ph-caret-left" aria-hidden="true"></i></button>
-                    <button type="button" id="carousel-next-paid" aria-label="次のキャンペーン外オプション" data-i18n-aria-label="options.nextPaid"><i class="ph-bold ph-caret-right" aria-hidden="true"></i></button>
-                </div>
-            </section>
-            </div>
-        </div>
-
-            <div class="digital-step-card condition-card lp-framed lp-framed--hover" id="notice-section">
-                <div class="step-badge red lp-frame-badge lp-frame-badge--brand" data-i18n="options.noticeTitle">オプション注意事項</div>
-                <div class="condition-list-content">
-                    <div class="condition-item">
-                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i>
-                        <span data-i18n-html="options.noticeBody">
-                    8つのオプションは入会時に<strong class="cond-em">自動契約</strong>されます<br />
-                    不要な場合は<strong class="cond-em" id="campaign-notice-deadline">10月末日まで</strong>に必ず解約をお願いいたします<br /><br />
-                    入会後<strong>[JOYFIT APP]</strong>から解約が可能です<br />
-                    解約後も月末迄サービスをご利用頂けます
-                        </span>
-                    </div>
-                    <div class="condition-item">
-                        <i class="ph-bold ph-warning" style="color: var(--brand); font-size: 1.2rem;"></i>
-                        <span class="notice-warning-inline" data-i18n="options.noticeWarning">※解約忘れによる返金は出来ません</span>
-                    </div>
-                </div>
-                <a href="https://www.youtube.com/shorts/qpvkmWi-vTM" class="cta-button-video" target="_blank" rel="noopener noreferrer">
-                    <i class="ph-fill ph-youtube-logo" style="font-size: 1.5rem;"></i>
-                    <span data-i18n="options.cancelVideo">解約方法はコチラをタップ</span>
-                </a>
-            </div>
-    </section>
-
-    <!-- アクセスマップセクション -->
+    <!-- 店舗写真（キャンペーン注意事項の直後） -->
     <div class="access-section-wrap reveal-up">
     <section class="access-section lp-framed">
         <div class="access-map-cta">
@@ -4108,20 +4731,87 @@
     </section>
     </div>
 
-</div>
+    <!-- オプション＋注意事項（折りたたみ） -->
+    <section class="options-unified-section reveal-up" id="options-group-section">
+        <div class="options-unified-inner" id="options-fold">
+            <button type="button" class="options-fold-toggle" id="options-fold-toggle" aria-expanded="false" aria-controls="options-fold-panel">
+                <span class="options-fold-summary">
+                    <span class="options-fold-chips" aria-hidden="true">
+                        <span class="options-fold-chip">自動契約</span>
+                    </span>
+                    <span class="options-fold-summary-main" data-i18n-html="options.foldTitle"><span class="highlight">8</span>つの自動契約オプション</span>
+                    <span class="options-fold-summary-sub" data-i18n="options.foldSub">内容を見る</span>
+                </span>
+                <span class="options-fold-action">
+                    <span data-i18n="options.foldOpen">詳細</span>
+                    <i class="ph-bold ph-caret-down" aria-hidden="true"></i>
+                </span>
+            </button>
+            <div class="options-fold-panel" id="options-fold-panel">
+            <section class="options-carousel-section">
+                <div class="text-box">
+                    <h2 class="section-title" data-i18n-html="options.freeTitle">
+                        <span class="highlight font-impact">8</span>つの自動契約オプション
+                    </h2>
+                    <p>
+                        <span data-i18n="options.freeIntroPrefix">キャンペーン期間中</span><br><span class="highlight-text" id="campaign-option-highlight">8つのオプション</span><span data-i18n="options.freeIntroSuffix">で使い放題！</span><br>
+                        <span class="text-box-note" id="campaign-option-note">※不要な場合は<span id="campaign-option-cancel-deadline">12月末日</span>までに必ず解約をお願いいたします。</span>
+                    </p>
+                </div>
+                <div class="scene">
+                    <div id="card-carousel-free" class="card-carousel"></div>
+                </div>
+                <div class="carousel-nav">
+                    <button type="button" id="carousel-prev-free" aria-label="前の自動契約オプション" data-i18n-aria-label="options.prevFree"><i class="ph-bold ph-caret-left" aria-hidden="true"></i></button>
+                    <button type="button" id="carousel-next-free" aria-label="次の自動契約オプション" data-i18n-aria-label="options.nextFree"><i class="ph-bold ph-caret-right" aria-hidden="true"></i></button>
+                </div>
+            </section>
 
-<!-- 固定バナー -->
-<div class="fixed-banner">
-    <a href="https://24-kyodo-freetrial.vercel.app/" class="banner-btn trial" target="_blank" rel="noopener noreferrer">
-        <i class="ph-bold ph-calendar-plus" style="font-size: 1.2rem;"></i><span data-i18n="banner.trial">無料見学・体験</span>
-    </a>
-    <a href="https://apps.apple.com/jp/app/joyfit-app/id1492426384" class="banner-btn app" data-app-join-link>
-        <i class="ph-bold ph-device-mobile" style="font-size: 1.2rem;"></i><span data-i18n="banner.appJoin">APP入会はこちら</span>
-    </a>
-</div>
+            <section class="options-carousel-section">
+                <div class="text-box">
+                    <h2 class="section-title" data-i18n-html="options.paidTitle">
+                        <span class="highlight font-impact">3</span>つのキャンペーン外オプション
+                    </h2>
+                    <p style="margin-top: 10px;" data-i18n="options.paidNote">
+                        ※こちらはご希望の方のみ契約いただけます
+                    </p>
+                </div>
+                <div class="scene">
+                    <div id="card-carousel-paid" class="card-carousel"></div>
+                </div>
+                <div class="carousel-nav">
+                    <button type="button" id="carousel-prev-paid" aria-label="前のキャンペーン外オプション" data-i18n-aria-label="options.prevPaid"><i class="ph-bold ph-caret-left" aria-hidden="true"></i></button>
+                    <button type="button" id="carousel-next-paid" aria-label="次のキャンペーン外オプション" data-i18n-aria-label="options.nextPaid"><i class="ph-bold ph-caret-right" aria-hidden="true"></i></button>
+                </div>
+            </section>
+            </div>
+        </div>
 
-<div id="banner-toggle-container">
-    <button type="button" id="banner-toggle-btn" aria-label="下部バナーを表示" data-i18n-aria-label="ui.bannerShow" aria-expanded="false"><i class="ph-bold ph-caret-up" id="toggle-icon" style="font-size: 20px;" aria-hidden="true"></i></button>
+            <div class="digital-step-card condition-card lp-framed lp-framed--hover" id="notice-section">
+                <div class="step-badge red lp-frame-badge lp-frame-badge--brand" data-i18n="options.noticeTitle">オプション注意事項</div>
+                <div class="condition-list-content">
+                    <div class="condition-item">
+                        <i class="ph-bold ph-check" style="color: var(--brand); font-size: 1.2rem;"></i>
+                        <span data-i18n-html="options.noticeBody">
+                    8つのオプションは入会時に<strong class="cond-em">自動契約</strong>されます<br />
+                    不要な場合は<strong class="cond-em" id="campaign-notice-deadline">12月末日まで</strong>に必ず解約をお願いいたします<br /><br />
+                    入会後<strong>[JOYFIT APP]</strong>から解約が可能です<br />
+                    解約後も月末迄サービスをご利用頂けます
+                        </span>
+                    </div>
+                    <div class="condition-item">
+                        <i class="ph-bold ph-warning" style="color: var(--brand); font-size: 1.2rem;"></i>
+                        <span class="notice-warning-inline" data-i18n="options.noticeWarning">※解約忘れによる返金は出来ません</span>
+                    </div>
+                </div>
+                <a href="https://www.youtube.com/shorts/qpvkmWi-vTM" class="cta-button-video" target="_blank" rel="noopener noreferrer">
+                    <i class="ph-fill ph-youtube-logo" style="font-size: 1.5rem;"></i>
+                    <span data-i18n="options.cancelVideo">解約方法はコチラをタップ</span>
+                </a>
+            </div>
+    </section>
+
+
 </div>
 
 <script>
@@ -4174,30 +4864,26 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // キャンペーン設定（締切・カウントダウン用）
     window.CAMPAIGN_CONFIG = {
-        endAt: new Date('2026-10-16T23:59:59+09:00'),
-        displayFrom: new Date('2026-09-25T00:00:00+09:00')
+        endAt: new Date('2026-12-25T23:59:59+09:00'),
+        displayFrom: new Date('2026-12-19T00:00:00+09:00')
     };
 
     // ====================================================
-    // 残り人数（9/25=残り30名・日付が変わるたび1名減・1名で固定）
+    // 残り人数（12/19=8名 → 1日ごとに1名減 → 12/25=1名）
     // ====================================================
     function getJSTNow() {
         return new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
     }
 
     function getCalendarRemaining() {
-        const START_REMAINING = 30;
-        const MIN_REMAINING = 1;
-        const COUNTDOWN_START = new Date(2026, 8, 25); // 9/25 JST
         const jst = getJSTNow();
+        const start = new Date(2026, 11, 19); // 12/19 → 8名
+        const end = new Date(2026, 11, 25);   // 12/25 → 1名
         const cur = new Date(jst.getFullYear(), jst.getMonth(), jst.getDate());
-
-        if (cur < COUNTDOWN_START) {
-            return START_REMAINING;
-        }
-
-        const dayIndex = Math.round((cur - COUNTDOWN_START) / (1000 * 60 * 60 * 24));
-        return Math.max(MIN_REMAINING, START_REMAINING - dayIndex);
+        if (cur < start) return 8;
+        if (cur >= end) return 1;
+        const dayIndex = Math.round((cur - start) / 86400000); // 0=19日
+        return Math.max(1, 8 - dayIndex);
     }
 
     function updateRemainingCount() {
@@ -4206,6 +4892,50 @@ document.addEventListener('DOMContentLoaded', function() {
             el.textContent = remaining;
         });
     }
+    window.updateRemainingCount = updateRemainingCount;
+
+    function bangFvCampaignPrice() {
+        const el = document.getElementById('fv-campaign-price');
+        if (!el) return;
+        const wrap = el.closest('.half-year-price-num');
+        const yen = wrap ? wrap.querySelector('.half-year-yen') : null;
+        [el, wrap, yen].forEach(function (node) {
+            if (!node) return;
+            node.classList.remove('is-bang');
+            void node.offsetWidth;
+            node.classList.add('is-bang');
+        });
+    }
+
+    function setFvPriceText(el, n) {
+        el.innerHTML = Number(n).toLocaleString('en-US').replace(',', '<span class="fv-price-comma">,</span>');
+    }
+
+    function animateFvCampaignPrice() {
+        const el = document.getElementById('fv-campaign-price');
+        if (!el) return;
+        const target = Number(el.getAttribute('data-price-target') || el.textContent.replace(/[^\d]/g, '')) || 3300;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            setFvPriceText(el, target);
+            return;
+        }
+        const duration = 1100;
+        const startAt = performance.now();
+        el.textContent = '0';
+        function tick(now) {
+            const t = Math.min(1, (now - startAt) / duration);
+            const eased = 1 - Math.pow(1 - t, 3);
+            setFvPriceText(el, Math.round(target * eased));
+            if (t < 1) {
+                requestAnimationFrame(tick);
+            } else {
+                setFvPriceText(el, target);
+                bangFvCampaignPrice();
+            }
+        }
+        requestAnimationFrame(tick);
+    }
+    animateFvCampaignPrice();
 
     // ====================================================
     // スクロール連動Reveal
@@ -4223,7 +4953,7 @@ document.addEventListener('DOMContentLoaded', function() {
     revealElements.forEach(el => revealObserver.observe(el));
 
     // ====================================================
-    // 入会時金額の動的表示（9月会費0円・10月は日割・キャンペーン月額3,289円）
+    // 入会時金額の動的表示（12〜2月キャンペーン月額3,300円税込）
     // ====================================================
     function calcProrateFee(year, month, joinDay, monthly) {
         const daysInMonth = new Date(year, month, 0).getDate();
@@ -4255,23 +4985,16 @@ document.addEventListener('DOMContentLoaded', function() {
         window.__lastJoinMonth = month;
         window.__lastJoinDate = date;
 
-        const initial = 5500;
-        const campaignMonthly = 3289;
+        const initial = 0; // クリスマスキャンペーン：初期費用0円
+        const campaignMonthly = 3300;
         const regularMonthly = 9350;
         let monthFee = 0;
         let monthNote = '';
-        let isProrate = false;
 
-        if (year === 2026 && month === 9) {
-            monthFee = 0;
-            monthNote = 'キャンペーン（0円）';
-        } else if (year === 2026 && month === 10) {
+        if ((year === 2026 && month === 12) || (year === 2027 && month <= 2)) {
+            // 今月の料金は入会日からの日割り（元LPの calcProrateFee と同じ計算式・表示形式）
             monthFee = calcProrateFee(year, month, date, campaignMonthly);
-            isProrate = true;
             monthNote = `日割（残り${remainingDays}日）`;
-        } else if ((year === 2026 && month >= 11 && month <= 12) || (year === 2027 && month <= 3)) {
-            monthFee = campaignMonthly;
-            monthNote = 'キャンペーン月額';
         } else {
             monthFee = regularMonthly;
             monthNote = '通常月額';
@@ -4308,8 +5031,9 @@ document.addEventListener('DOMContentLoaded', function() {
         const fold = document.getElementById('options-fold');
         const toggle = document.getElementById('options-fold-toggle');
         if (!fold || !toggle) return;
-        toggle.addEventListener('click', function () {
-            const open = fold.classList.toggle('is-open');
+
+        function setFoldOpen(open) {
+            fold.classList.toggle('is-open', open);
             toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
             const label = toggle.querySelector('[data-i18n="options.foldOpen"]');
             if (label) {
@@ -4317,82 +5041,242 @@ document.addEventListener('DOMContentLoaded', function() {
                     ? (window.JoyfitI18n ? JoyfitI18n.t('options.foldClose', '閉じる') : '閉じる')
                     : (window.JoyfitI18n ? JoyfitI18n.t('options.foldOpen', '詳細') : '詳細');
             }
+        }
+
+        function openFoldAndScroll() {
+            setFoldOpen(true);
+            const target = document.getElementById('options-group-section');
+            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        toggle.addEventListener('click', function () {
+            setFoldOpen(!fold.classList.contains('is-open'));
         });
+
+        document.querySelectorAll('a[href="#options-group-section"]').forEach(function (link) {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                openFoldAndScroll();
+            });
+        });
+
+        if (location.hash === '#options-group-section') {
+            setFoldOpen(true);
+        }
     })();
 
     // オプションカルーセルは campaign-i18n.js で初期化
-
-    // ====================================================
-    // スクロールで上下固定バナーを自動非表示（下は×で固定オフも可）
-    // ====================================================
-    // 初回は見学・体験バナーを非表示（入会CTAを優先）。×ボタンで表示可能。
-    let bottomBannerLockedHidden = true;
-    const SCROLL_HIDE_Y = 56;
-    const SCROLL_SHOW_Y = 24;
-
-    function setBottomBannerHidden(hidden) {
-        document.body.classList.toggle('banner-hidden', hidden);
-    }
-
-    function updateScrollBanners() {
-        if (bottomBannerLockedHidden) {
-            setBottomBannerHidden(true);
-            return;
-        }
-        const y = window.scrollY;
-        if (y > SCROLL_HIDE_Y) {
-            setBottomBannerHidden(true);
-        } else if (y <= SCROLL_SHOW_Y) {
-            setBottomBannerHidden(false);
-        }
-    }
-
-    window.addEventListener('scroll', updateScrollBanners, { passive: true });
-
-    const toggleBtn = document.getElementById('banner-toggle-btn');
-    const toggleIcon = document.getElementById('toggle-icon');
-    function setBannerToggleAria(isHidden) {
-        if (!toggleBtn) return;
-        const label = window.JoyfitI18n
-            ? JoyfitI18n.t(isHidden ? 'ui.bannerShow' : 'ui.bannerHide', isHidden ? '下部バナーを表示' : '下部バナーを閉じる')
-            : (isHidden ? '下部バナーを表示' : '下部バナーを閉じる');
-        toggleBtn.setAttribute('aria-label', label);
-    }
-    function syncBannerToggleUi(isHidden) {
-        if (!toggleBtn || !toggleIcon) return;
-        if (isHidden) {
-            toggleIcon.classList.remove('ph-x');
-            toggleIcon.classList.add('ph-caret-up');
-        } else {
-            toggleIcon.classList.remove('ph-caret-up');
-            toggleIcon.classList.add('ph-x');
-        }
-        toggleBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
-        setBannerToggleAria(isHidden);
-    }
-    if (toggleBtn) {
-        setBottomBannerHidden(true);
-        syncBannerToggleUi(true);
-        toggleBtn.addEventListener('click', function() {
-            bottomBannerLockedHidden = !bottomBannerLockedHidden;
-            const isHidden = bottomBannerLockedHidden;
-            setBottomBannerHidden(isHidden);
-            syncBannerToggleUi(isHidden);
-            if (!isHidden) {
-                updateScrollBanners();
-            }
-        });
-    }
-    window.addEventListener('joyfit:langchange', function() {
-        setBannerToggleAria(bottomBannerLockedHidden);
-    });
 });
 </script>
 
 <script src="locales.bundle.js"></script>
 <script src="i18n.js"></script>
 <script src="campaign-i18n.js"></script>
-<script>JoyfitI18n.init('campaign').then(function () { if (window.CampaignI18n) CampaignI18n.apply(); });</script>
+<script>JoyfitI18n.init('campaign').then(function () { if (window.CampaignI18n) CampaignI18n.apply(); if (typeof updateRemainingCount === 'function') updateRemainingCount(); });</script>
 
+    <style id="xmas-style">
+        /* ===== クリスマスキャンペーン 追加スタイル（控えめ） ===== */
+        .gold-metallic-banner { background: #0b3d2a !important; }
+        .xmas-banner-title { color: #f3e3b0 !important; letter-spacing: 0.02em; }
+        .xmas-period__pre[hidden] { display: none; }
+        .xmas-period__pre {
+            display: block; margin-top: 0.45rem; font-weight: 900; color: #0e5c3a; font-size: 0.95rem;
+        }
+        .xmas-period__pre::before { content: "事前告知｜"; }
+        .xmas-initial-usual { color: #888; font-weight: 700; font-size: 0.85em; margin-right: 0.2rem; text-decoration-color: var(--brand); }
+        .xmas-initial-value { color: var(--brand); font-weight: 900; }
+        .xmas-initial-from { font-size: 0.8em; margin-right: 0.25rem; white-space: nowrap; }
+        .xmas-initial-from[hidden] { display: none; }
+        .xmas-snow { position: fixed; inset: 0; pointer-events: none; z-index: 1; overflow: hidden; }
+        .xmas-snow span {
+            position: absolute; top: -12px; border-radius: 50%; background: rgba(255,255,255,0.95);
+            box-shadow: 0 0 0 1px rgba(170, 195, 185, 0.55);
+            animation: xmasFall linear infinite;
+        }
+        @keyframes xmasFall {
+            0% { transform: translate3d(0, -12px, 0); opacity: 0; }
+            10% { opacity: 0.9; }
+            100% { transform: translate3d(var(--dx, 12px), 105vh, 0); opacity: 0.2; }
+        }
+        @media (prefers-reduced-motion: reduce) { .xmas-snow { display: none; } }
+
+        .gold-metallic-banner .banner-segment, .gold-metallic-banner .lang-switcher__btn, .gold-metallic-banner .banner-deadline { color: #ffffff !important; }
+        .gold-metallic-banner .banner-sep { background: rgba(255,255,255,0.45) !important; }
+        .xmas-banner-title { color: #f3e3b0 !important; }
+        /* プラスα：初期費用0円（メインの月会費3,300円の下に控えめに） */
+        .xmas-plus {
+            order: 5; display: inline-flex; align-items: baseline; justify-content: center; flex-wrap: wrap;
+            gap: 0.15rem 0.45rem; margin: 0.2rem 0 0; padding: 0.45rem 1.1rem;
+            border: 2px solid #0e5c3a; border-radius: 12px; background: #fff;
+            font-weight: 900; color: #0e5c3a; line-height: 1.2;
+        }
+        .xmas-plus__tag { font-size: 0.85rem; background: #0e5c3a; color: #fff; border-radius: 6px; padding: 0.15rem 0.45rem; align-self: center; }
+        .xmas-plus__main { font-size: 1.25rem; }
+        .xmas-plus__main b { font-size: 1.9rem; color: var(--brand); margin: 0 0.05rem; }
+        .xmas-plus__tax { font-size: 0.75rem; color: #555; }
+        .xmas-plus__usual { font-size: 0.8rem; color: #777; text-decoration: line-through; text-decoration-color: var(--brand); font-weight: 700; }
+        .xmas-plus-pre { order: 6; margin: 0; font-size: 0.8rem; font-weight: 700; color: #0e5c3a; }
+        .xmas-plus-pre[hidden] { display: none; }
+        /* トップ価格のカンマ：Inter Tight のカンマが斜線状で下がるため別フォントに */
+        #fv-campaign-price .fv-price-comma { font-family: Arial, "Helvetica Neue", "Noto Sans JP", sans-serif; font-weight: 900; letter-spacing: 0; display: inline-block;; transform: translateY(-0.2em); }
+        .fv-urgency.xmas-period { flex-direction: column; gap: 0.35rem; }
+        /* ===== デザイン仕上げ（見た目のみ・内容/構成は変更なし） ===== */
+        .gold-metallic-banner { background: linear-gradient(180deg, #0d4631 0%, #0a3826 100%) !important; border-bottom: 2px solid #c9a24a !important; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+        .xmas-banner-title { letter-spacing: 0.06em !important; }
+        .fv-stage.fv-stage--dec-premium { background: radial-gradient(120% 60% at 50% 0%, #fbf8f1 0%, rgba(251,248,241,0) 70%); }
+        .fv-urgency.xmas-period .fv-urgency__deadline { letter-spacing: 0.04em; }
+        .xmas-period__pre {
+            display: inline-block; align-self: center; margin-top: 0.35rem; padding: 0.18rem 0.8rem;
+            border: 1px solid rgba(201,162,74,0.75); border-radius: 999px; background: #fffdf7;
+            font-size: 0.88rem; letter-spacing: 0.03em;
+        }
+        .xmas-period__pre[hidden] { display: none; }
+        .xmas-plus {
+            margin-top: 0.55rem; padding: 0.55rem 1.25rem 0.5rem;
+            border: 1.5px solid #0e5c3a; border-radius: 14px;
+            background: linear-gradient(180deg, #ffffff 0%, #f8fbf9 100%);
+            box-shadow: 0 3px 0 rgba(201,162,74,0.55), 0 6px 16px rgba(14,92,58,0.08);
+        }
+        .xmas-plus__tag { letter-spacing: 0.06em; border-radius: 999px; padding: 0.15rem 0.55rem; }
+        .xmas-plus-pre { margin-top: 0.55rem; max-width: none; align-self: center; white-space: nowrap; font-size: 0.76rem; line-height: 1.5; letter-spacing: 0.01em; }
+        .xmas-snow span { opacity: 0.85; }
+        /* ===== 修正3：事前告知行の削除／ヘッダー帯の文字を白に統一／初期費用0円枠の整え ===== */
+        #xmas-pre-note, .xmas-period__pre { display: none !important; }
+        .gold-metallic-banner, .gold-metallic-banner * { color: #ffffff !important; }
+        .gold-metallic-banner .banner-remaining-inline .highlight-num { color: #ffffff !important; }
+        .gold-metallic-banner .lang-switcher__menu, .gold-metallic-banner .lang-switcher__menu * { color: #111111 !important; }
+        .xmas-plus {
+            display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+            flex-wrap: nowrap; gap: 0.3rem; width: auto; min-width: min(100%, 19rem);
+            margin: 0.7rem auto 0; padding: 0.6rem 1.4rem 0.55rem; line-height: 1;
+        }
+        .xmas-plus__row { display: inline-flex; align-items: baseline; justify-content: center; gap: 0.4rem; white-space: nowrap; }
+        .xmas-plus__tag { align-self: center; line-height: 1.2; padding: 0.2rem 0.6rem; }
+        .xmas-plus__main { display: inline-flex; align-items: baseline; line-height: 1; }
+        .xmas-plus__main b { line-height: 1; }
+        .xmas-plus__tax { line-height: 1; white-space: nowrap; }
+        .xmas-plus__usual { line-height: 1; white-space: nowrap; font-size: 0.78rem; letter-spacing: 0.02em; }
+        .xmas-plus-pre { margin: 0.6rem auto 0; text-align: center; line-height: 1.6; }
+        /* ===== 背景シンプル化：FVのクリームのグラデーションを外して元12月LPと同じ白背景に統一／雪は控えめに ===== */
+        .fv-stage.fv-stage--dec-premium { background: none; }
+        .xmas-snow span { opacity: 0.45; box-shadow: 0 0 0 1px rgba(170, 195, 185, 0.3); }
+        /* ===== 追加修正：雪を前より見える程度に（濃さ・粒を少し上げる） ===== */
+        .xmas-snow span { opacity: 0.8; background: #ffffff; box-shadow: 0 0 0 1px rgba(120, 160, 142, 0.6), 0 0 3px rgba(120, 160, 142, 0.35); }
+        /* ===== 初期費用0円枠の文字デザイン刷新（上品・控えめ／内容・構成は変更なし） ===== */
+        .xmas-plus {
+            position: relative; gap: 0.42rem;
+            min-width: min(100%, 18.5rem);
+            margin: 0.85rem auto 0; padding: 0.72rem 1.6rem 0.62rem;
+            border: 1px solid rgba(201,162,74,0.7); border-radius: 10px;
+            background: #fffdfa;
+            box-shadow: 0 1px 0 rgba(14,92,58,0.04), 0 6px 18px rgba(14,92,58,0.05);
+        }
+        .xmas-plus::before {
+            content: ""; position: absolute; left: 50%; top: -1px; transform: translateX(-50%);
+            width: 2.6rem; height: 2px; background: #c9a24a; border-radius: 0 0 2px 2px;
+        }
+        .xmas-plus__row { align-items: baseline; gap: 0.5rem; }
+        .xmas-plus__tag {
+            align-self: center; background: transparent; color: #0e5c3a;
+            border: 1px solid rgba(14,92,58,0.45); border-radius: 999px;
+            font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em;
+            padding: 0.2rem 0.45rem 0.2rem 0.6rem; line-height: 1.2;
+        }
+        .xmas-plus__main { font-size: 1.08rem; font-weight: 700; letter-spacing: 0.08em; color: #0e5c3a; }
+        /* 数字もLP全体と同じゴシック体で統一 */
+        .xmas-plus__main b {
+            font-family: "Inter Tight", Inter, "Noto Sans JP", sans-serif;
+            font-size: 2.05rem; font-weight: 900; line-height: 0.95; color: #b3122e;
+            margin: 0 0.1rem 0 0.16rem; letter-spacing: -0.01em;
+        }
+        .xmas-plus__tax { font-size: 0.66rem; font-weight: 500; color: #8a8a8a; letter-spacing: 0.02em; }
+        .xmas-plus__usual {
+            font-size: 0.72rem; font-weight: 500; color: #9a9a9a; letter-spacing: 0.06em;
+            text-decoration: line-through; text-decoration-thickness: 1px; text-decoration-color: rgba(179,18,46,0.55);
+        }
+        .xmas-plus-pre { margin: 0.7rem auto 0; font-size: 0.72rem; font-weight: 500; color: #4f6b5c; letter-spacing: 0.04em; line-height: 1.7; }
+    
+        /* ===== 追加修正5：初期費用0円を枠なしで作り直し（細いゴールドの区切り線＋文字の大小・字間） ===== */
+        .xmas-plus.xmas-plus--v5 {
+            position: relative; display: inline-flex; flex-direction: column; align-items: center; justify-content: flex-start;
+            gap: 0.3rem; width: auto; min-width: 0; margin: 1.05rem auto 0; padding: 0.8rem 0.5rem 0;
+            border: 0; border-radius: 0; background: transparent; box-shadow: none; line-height: 1;
+        }
+        .xmas-plus.xmas-plus--v5::before {
+            content: ""; position: absolute; left: 50%; top: 0; transform: translateX(-50%);
+            width: 11rem; max-width: 80vw; height: 1px;
+            background: linear-gradient(90deg, rgba(201,162,74,0) 0%, rgba(201,162,74,0.85) 50%, rgba(201,162,74,0) 100%);
+            border-radius: 0;
+        }
+        .xmas-plus--v5 .xmas-plus__lead { display: inline-flex; align-items: center; gap: 0.55rem; }
+        .xmas-plus--v5 .xmas-plus__lead::before, .xmas-plus--v5 .xmas-plus__lead::after { content: ""; width: 1.4rem; height: 1px; background: rgba(201,162,74,0.7); }
+        .xmas-plus--v5 .xmas-plus__tag {
+            background: transparent; border: 0; border-radius: 0; padding: 0;
+            font-family: "Noto Sans JP", sans-serif; font-size: 0.7rem; font-weight: 700; color: #0e5c3a;
+            letter-spacing: 0.32em; text-indent: 0.32em; line-height: 1.2;
+        }
+        .xmas-plus--v5 .xmas-plus__row { display: inline-flex; align-items: baseline; justify-content: center; gap: 0.3rem; white-space: nowrap; margin-top: 0.1rem; }
+        .xmas-plus--v5 .xmas-plus__main {
+            display: inline-flex; align-items: baseline; font-family: "Noto Sans JP", sans-serif;
+            font-size: 0.98rem; font-weight: 700; letter-spacing: 0.16em; color: #1f3d30; line-height: 1;
+        }
+        .xmas-plus--v5 .xmas-plus__main b {
+            font-family: "Inter Tight", Inter, "Noto Sans JP", sans-serif; font-size: 1.9rem; font-weight: 800;
+            line-height: 0.9; color: #b3122e; margin: 0 0.06rem 0 0.3rem; letter-spacing: 0;
+        }
+        .xmas-plus--v5 .xmas-plus__yen { font-size: 0.9rem; font-weight: 700; letter-spacing: 0; color: #1f3d30; margin-left: 0.04rem; }
+        .xmas-plus--v5 .xmas-plus__tax { font-size: 0.62rem; font-weight: 500; color: #9a9a9a; letter-spacing: 0.02em; line-height: 1; white-space: nowrap; }
+        .xmas-plus--v5 .xmas-plus__usual {
+            font-size: 0.68rem; font-weight: 500; color: #a0a0a0; letter-spacing: 0.1em; line-height: 1; white-space: nowrap; text-decoration: none; margin-top: 0.05rem;
+        }
+        .xmas-plus--v5 .xmas-plus__usual s { text-decoration: line-through; text-decoration-thickness: 1px; text-decoration-color: rgba(179,18,46,0.5); }
+        @media (max-width: 340px) { .xmas-plus--v5 .xmas-plus__main { font-size: 0.92rem; letter-spacing: 0.1em; } .xmas-plus--v5 .xmas-plus__main b { font-size: 1.75rem; } }
+            /* ===== 追加修正6：初期費用0円ブロック全体を一回り目立たせる（枠なし・ゴールド線・フォントは維持） ===== */
+        .xmas-plus--v5 .xmas-plus__tag { font-size: 0.84rem; font-weight: 900; }
+        .xmas-plus--v5 .xmas-plus__lead::before, .xmas-plus--v5 .xmas-plus__lead::after { width: 1.7rem; }
+        .xmas-plus--v5 .xmas-plus__main { font-size: 1.22rem; font-weight: 900; letter-spacing: 0.12em; }
+        .xmas-plus--v5 .xmas-plus__main b { font-size: 2.6rem; font-weight: 900; margin: 0 0.06rem 0 0.32rem; }
+        .xmas-plus--v5 .xmas-plus__yen { font-size: 1.15rem; font-weight: 900; color: #1f3d30; }
+        .xmas-plus--v5 .xmas-plus__tax { font-size: 0.76rem; font-weight: 700; color: #6f6f6f; }
+        .xmas-plus--v5 .xmas-plus__usual { font-size: 0.82rem; font-weight: 700; color: #7a7a7a; letter-spacing: 0.06em; margin-top: 0.12rem; }
+        .xmas-plus--v5 .xmas-plus__usual s { text-decoration-thickness: 1.5px; text-decoration-color: rgba(179,18,46,0.7); }
+        .xmas-plus--v5 .xmas-plus__row { gap: 0.35rem; margin-top: 0.2rem; }
+        @media (max-width: 340px) { .xmas-plus--v5 .xmas-plus__main { font-size: 1.1rem; letter-spacing: 0.08em; } .xmas-plus--v5 .xmas-plus__main b { font-size: 2.35rem; } }
+    </style>
+    <div class="xmas-snow" aria-hidden="true" id="xmas-snow"></div>
+    <script>
+    // 事前告知期間（12/19より前）は料金欄の初期費用に開始日を表示
+    (function () {
+        var now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
+        var start = new Date(2026, 11, 19);
+        var fromEl = document.getElementById('xmas-initial-from');
+        var fromFee = document.getElementById('xmas-initial-from-fee');
+        if (fromFee && now < start) fromFee.hidden = false;
+        if (fromEl && now < start) fromEl.hidden = false;
+    })();
+    </script>
+    <script>
+    (function () {
+        var box = document.getElementById('xmas-snow');
+        if (box && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            var n = window.innerWidth < 600 ? 20 : 30;
+            for (var i = 0; i < n; i++) {
+                var s = document.createElement('span');
+                var size = 5.5 + Math.random() * 6;
+                s.style.left = (Math.random() * 100) + '%';
+                s.style.width = s.style.height = size + 'px';
+                s.style.animationDuration = (9 + Math.random() * 8) + 's';
+                s.style.animationDelay = (-Math.random() * 14) + 's';
+                s.style.setProperty('--dx', (Math.random() * 40 - 20) + 'px');
+                box.appendChild(s);
+            }
+        }
+        // 12/17〜18 は事前告知表示
+        var now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
+        var start = new Date(2026, 11, 19);
+        var note = document.getElementById('xmas-pre-note');
+        if (note && now < start) note.hidden = false;
+    })();
+    </script>
 </body>
 </html>

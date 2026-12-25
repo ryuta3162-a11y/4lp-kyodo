@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APP入会案内</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root { --banner-red: #C21632; }
+    html, body { margin: 0; width: 100%; height: 100%; }
+    body { font-family: "Noto Sans JP", sans-serif; background: #fff; }
+
+    .app-stage {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      place-items: center;
+      padding: 28px 24px;
+      box-sizing: border-box;
+      overflow: hidden;
+      background: #fff;
+    }
+    .join-banner {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: min(100%, 640px);
+      min-height: 124px;
+      padding: 12px;
+      box-sizing: border-box;
+      border: 0;
+      border-radius: 999px;
+      overflow: visible;
+      -webkit-tap-highlight-color: transparent;
+      animation: banner-pulse 2.5s ease-in-out infinite;
+      animation-play-state: paused;
+      background: #C21632;
+    }
+    .tap-ripples i { display: none; }
+    .tap-ripples i:nth-child(2) { display: none; }
+    .tap-particles i { animation: capsule-pop 2.5s cubic-bezier(.18,.84,.28,1) infinite; animation-play-state: paused; }
+    .tap-particles::before, .tap-particles::after { display: none; }
+    .banner-message {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 0;
+      box-sizing: border-box;
+      text-align: center;
+      white-space: nowrap;
+      line-height: 1.05;
+      letter-spacing: -.02em;
+      z-index: 1;
+      color: #fff;
+      font-weight: 900;
+      font-style: normal;
+      font-size: 42px;
+    }
+    .tap-hand {
+      position: absolute;
+      right: -8px;
+      top: 76%;
+      width: 70px;
+      height: 77px;
+      transform: translateY(-50%) rotate(0deg);
+      transform-origin: 50% 75%;
+      animation: hand-tap 2.5s ease-in-out infinite;
+      animation-play-state: paused;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .tap-ripples { position: absolute; inset: 0; pointer-events: none; overflow: visible; z-index: 2; }
+    .tap-particles { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
+    .tap-particles i {
+      position: absolute;
+      left: 91%;
+      top: 52%;
+      width: 16px;
+      height: 7px;
+      border-radius: 999px;
+      opacity: 0;
+      background: #000;
+      transform-origin: 50% 50%;
+    }
+    .tap-particles i:nth-child(1) { --dx: -34px; --dy: -24px; --angle: -145deg; }
+    .tap-particles i:nth-child(2) { --dx: -8px; --dy: -38px; --angle: -90deg; }
+    .tap-particles i:nth-child(3) { --dx: 26px; --dy: -30px; --angle: -35deg; }
+    .tap-particles i:nth-child(4) { --dx: 36px; --dy: 8px; --angle: 5deg; }
+    .tap-particles i:nth-child(5) { --dx: 18px; --dy: 32px; --angle: 55deg; }
+    .tap-particles i:nth-child(6) { --dx: -18px; --dy: 34px; --angle: 115deg; }
+    .tap-particles i:nth-child(7) { --dx: -38px; --dy: 10px; --angle: 175deg; }
+    .tap-particles i:nth-child(8) { --dx: -30px; --dy: -10px; --angle: -175deg; }
+    .tap-hand svg { display: block; width: 100%; height: 100%; fill: #fff; }
+
+    @keyframes banner-pulse {
+      0%, 100% { transform: scale(1); }
+      48% { transform: scale(1.018); }
+    }
+    @keyframes hand-tap {
+      0%, 34%, 62%, 100% { transform: translateY(-50%) rotate(0deg); }
+      44% { transform: translateY(-40%) rotate(-5deg); }
+      52% { transform: translateY(-47%) rotate(-2deg); }
+    }
+    @keyframes capsule-pop {
+      0%, 34% { opacity: 0; transform: translate(0, 0) rotate(var(--angle)) scale(.25); }
+      44% { opacity: 1; transform: translate(0, 0) rotate(var(--angle)) scale(1.35); }
+      52% { opacity: 1; transform: translate(calc(var(--dx) * .42), calc(var(--dy) * .42)) rotate(var(--angle)) scale(1.08); }
+      68% { opacity: .72; transform: translate(var(--dx), var(--dy)) rotate(var(--angle)) scale(.42); }
+      78%, 100% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--angle)) scale(.12); }
+    }
+  </style>
+</head>
+<body>
+  <main class="app-stage" aria-label="アプリ入会のご案内">
+    <button id="join-banner" class="join-banner" type="button" aria-label="APP入会はこちらをタップ">
+      <span class="banner-message">APP入会はこちらをタップ</span>
+      <span class="tap-ripples" aria-hidden="true"><i></i><i></i></span>
+      <span class="tap-particles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="tap-hand" aria-hidden="true">
+        <svg viewBox="0 0 64 72" xmlns="http://www.w3.org/2000/svg">
+          <path d="M28 67c-6-2-11-6-14-12L5 41c-2-3-1-6 2-8 3-2 6-1 9 2l5 6V12c0-4 3-7 7-7s7 3 7 7v18c1-3 3-5 7-5 3 0 5 2 6 5 1-2 3-3 6-3 4 0 7 3 7 7v16c0 9-4 16-11 20-5 3-15 3-22-3Z" stroke="#000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+        </svg>
+      </span>
+    </button>
+  </main>
+</body>
+</html>
