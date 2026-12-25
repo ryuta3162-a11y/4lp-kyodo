@@ -1,0 +1,7 @@
+{
+  "name": "kyodo-lp-deta",
+  "private": true,
+  "dependencies": {
+    "@vercel/functions": "^3.3.4"
+  }
+}

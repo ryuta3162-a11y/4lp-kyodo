@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "JOYFIT24經堂年末年初活動",
+    "description": "JOYFIT24經堂年末年初活動（2026年12月26日～2027年1月3日）。1月～6月每月會費2,027日圓（含稅），入會費・12月會費0日圓，加購項目12月・1月免費。限額先到先得30名。"
+  },
+  "opening": {
+    "ariaLabel": "活動介紹",
+    "label": "還來得及！<br><span class=\"lp-o-label-summer\">冬季啟動<br>活動</span>",
+    "lead": "名額有限",
+    "valueLine1": "1～6月每月2,027日圓（含稅）",
+    "valueLine2": "須在籍至7月末",
+    "cdDay": "天",
+    "cdHour": "時",
+    "cdMin": "分",
+    "cdSec": "秒",
+    "remaining": "剩餘",
+    "remainingUnit": "名",
+    "capacityTotal": "先搶<span class=\"lp-o-capacity-num\">20</span>名限定",
+    "remainingNow": "現剩名額",
+    "note": "※再入會<span class=\"dynamic-remaining-count\">--</span>名即結束限定活動"
+  },
+  "hero": {
+    "title": "<span class=\"campaign-title-summer\">冬季啟動<br>活動</span>",
+    "appBadge": "最快5分鐘・當天可用",
+    "brandKicker": "<span class=\"fv-brand-kicker__name\">JOYFIT24經堂12月</span><span class=\"fv-brand-kicker__mark\">限定</span>",
+    "fvUrgency": "<span class=\"fv-urgency__deadline\">12/26(六)〜1/3(日)</span><span class=\"fv-urgency__sep\" aria-hidden=\"true\">·</span><span class=\"fv-urgency__cap\">限額30名</span><span class=\"fv-urgency__sep\" aria-hidden=\"true\">·</span><span class=\"fv-urgency__left\">剩餘<span class=\"dynamic-remaining-count\">--</span>名</span>",
+    "halfYearCatch": "<span class=\"fv-catch-lead\">3個月</span><span class=\"fv-catch-sub\">月會費</span>"
+  },
+  "pricing": {
+    "monthsList": "12月・2027年1月・2月",
+    "usualMonthly": "通常 <span class=\"price-usual-strike\">9,350</span>日圓（含稅）／月",
+    "perMonthUnit": "元(含稅)/月",
+    "optionLabel": "中途退會時解約金33,000日圓（含稅）",
+    "optionLabelSub": "8項自動簽約選項",
+    "perkBadge": "活動特典",
+    "initialLabel": "初始費用<br><span class=\"label-sub\">入會金・註冊費</span>",
+    "yen": "元",
+    "yenTaxIncl": "元(含稅)",
+    "joinAmountLabel": "入會時應付金額",
+    "joinAmountAt": "(<span class=\"join-date\">{m}/{d}</span>)入會時應付金額",
+    "prorateNote": "",
+    "optionFees": "選項費用",
+    "optionHighlight": "8個選項",
+    "optionNote": "※不需要的選項請務必在<span id=\"campaign-option-cancel-deadline\">1月末</span>前解約。",
+    "optionCancelDeadline": "1月末",
+    "noticeDeadline": "1月末前",
+    "julyFeeLabel": "7月會費<br><span class=\"label-sub\">7月免費</span>",
+    "afterFeb2027": "2027年3月〜",
+    "monthsNote": "2026年12月至2027年7月的三個月",
+    "halfYearPeriod": "2026.12 – 2027.02",
+    "perMonthUnitTax": "(含稅)/月",
+    "halfYearTaxNote": "（含稅）／月",
+    "eachMonth": "每月",
+    "optionCatch": "須持續在籍",
+    "optionMonth": "<span class=\"hy-n\">2027</span><span class=\"hy-u\">年</span><span class=\"hy-n\">2</span><span class=\"hy-u\">月末</span>",
+    "augustFeeCatch": "月會費",
+    "augustFeeSub": "11月活動價",
+    "augustFeeMonth": "<span class=\"hy-n\">11</span><span class=\"hy-u\">月</span>",
+    "joinFeeToggle": "本月與之後的費用",
+    "mustStayLabel": "須持續在籍",
+    "mustStayCaption": "須持續至",
+    "mustStayUntil": "至2027年7月末",
+    "mustStayNote": "須滿3個月在籍",
+    "joinNowTitle": "本月費用（今日入會）",
+    "initialFeeLabel": "初期費用",
+    "futureBillingTitle": "之後月會費",
+    "campaignPeriodFee": "〜2027年7月",
+    "plusOption": "＋選項費",
+    "taxInclParen": "（含稅）"
+  },
+  "conditions": {
+    "badge": "活動注意事項",
+    "itemInitial": "入會時產生初期費用5,500日圓（含稅）",
+    "item1": "適用本活動須在籍至<strong class=\"cond-em\">2027年7月末</strong>",
+    "item2": "期間內退會時產生解約金33,000日圓（含稅）",
+    "item3": "各項選項均<strong class=\"cond-em\">自動簽約</strong>。如需在選項免費期間解約，請務必在<strong class=\"cond-em\">1月末前</strong>透過 JOYFIT App 解約。未提交解約申請將自動續約。因忘記解約產生的費用不予退款。",
+    "item4": "法人入會不適用"
+  },
+  "steps": {
+    "step1Badge": "追加特典",
+    "step1Lead": "更多優惠請點此",
+    "step1Title": "介紹・學生・他店移籍等",
+    "step1Desc": "※學生優惠於通常月費開始時適用",
+    "step1Btn": "申請",
+    "step2Badge": "APP入會",
+    "step2Title": "最快5分鐘完成",
+    "step2Desc": "最短5分・當日可用",
+    "step2Btn": "立即入會",
+    "step2BtnSub": "透過APP最快5分鐘",
+    "trialBtn": "參觀・體驗",
+    "trialFree": "免費",
+    "tapHint": "請點按鈕",
+    "tap": "點擊",
+    "joinPointFast": "最快5分鐘完成",
+    "joinPointReady": "入會後即可使用",
+    "step1SoftLink": "介紹·學生·移籍等追加優惠"
+  },
+  "options": {
+    "freeTitle": "<span class=\"highlight font-impact\">8</span>項自動簽約選項",
+    "freeIntroPrefix": "活動期間",
+    "freeIntroSuffix": "暢享使用！",
+    "paidTitle": "<span class=\"highlight font-impact\">3</span>項活動外選項",
+    "paidNote": "※僅希望簽約者可選",
+    "freeBadge": "自動簽約選項",
+    "paidBadge": "活動外選項",
+    "prevFree": "上一項自動簽約選項",
+    "nextFree": "下一項自動簽約選項",
+    "prevPaid": "上一項活動外選項",
+    "nextPaid": "下一項活動外選項",
+    "noticeTitle": "選項注意事項",
+    "noticeBody": "8個選項入會時<strong class=\"cond-em\">自動簽約</strong><br />不需要時請務必在<strong class=\"cond-em\" id=\"campaign-notice-deadline\">1月末前</strong>解約<br /><br />入會後可透過<strong>[JOYFIT APP]</strong>解約<br />解約後當月仍可使用服務",
+    "noticeWarning": "※忘記解約不予退款",
+    "cancelVideo": "點此查看解約方法",
+    "monthlyPrefix": "月費",
+    "taxSuffix": "(含稅)",
+    "items": {
+      "hydrogen": {
+        "name": "氫水 & 蛋白粉",
+        "description": "氫水+蛋白粉<br>超值組合[每天最多6杯]"
+      },
+      "hotStudio": {
+        "name": "熱瑜伽工作室",
+        "description": "世田谷區最大級<br>課程讓你大汗淋漓！"
+      },
+      "supportVip": {
+        "name": "安心支援VIP",
+        "description": "萬一發生時也安心的<br>JOYFIT專屬支援方案"
+      },
+      "onlineLesson": {
+        "name": "線上課程",
+        "description": "在家也能上專業課程！<br>無法來館的日子也安心"
+      },
+      "tanning": {
+        "name": "美黑機",
+        "description": "打造理想膚色！<br>※每天最多20分鐘"
+      },
+      "selfEsthe": {
+        "name": "自助美容",
+        "description": "與美容院相同<br>商用機器無限使用"
+      },
+      "rentalMat": {
+        "name": "租賃瑜伽墊",
+        "description": "不用自帶墊！<br>參加熱瑜伽必備"
+      },
+      "rentalTowel": {
+        "name": "租賃毛巾",
+        "description": "出汗也安心租賃<br>面巾・浴巾"
+      },
+      "bodyScale": {
+        "name": "體成分儀",
+        "description": "測量體脂・肌肉量<br>優化訓練"
+      },
+      "locker": {
+        "name": "租賃置物櫃",
+        "description": "衣物鞋子可存放<br>您的專屬置物櫃"
+      },
+      "pilates": {
+        "name": "皮拉提斯核心床",
+        "description": "使用皮拉提斯器械<br>鍛鍊核心等部位"
+      },
+      "yogaLocker": {
+        "name": "瑜伽墊置物櫃",
+        "description": "存放您的瑜伽墊<br>減輕攜帶負擔"
+      }
+    },
+    "foldTitle": "<span class=\"highlight\">8</span>項自動簽約選項",
+    "foldSub": "查看內容",
+    "foldOpen": "詳情",
+    "foldClose": "收合"
+  },
+  "access": {
+    "logoAlt": "JOYFIT24經堂",
+    "exteriorLabel": "店舖外觀",
+    "exteriorAlt": "店舖外觀",
+    "storeName": "JOYFIT24經堂",
+    "address": "〒156-0052<br>東京都世田谷區經堂5-23-13 2F・3F",
+    "accessLabel": "交通",
+    "accessText": "小田急線「經堂站」步行9分鐘",
+    "hoursLabel": "接待時間",
+    "hoursWeekday": "平日 10:00～21:00",
+    "hoursWeekend": "週末假日 12:00～20:00",
+    "hoursNote": "※每週一・週四全天無工作人員",
+    "mapBtn": "在Google地圖查看路線",
+    "facilities": {
+      "gym": {
+        "alt": "健身房",
+        "title": "2F健身區",
+        "desc": "寬敞空間×豐富器材"
+      },
+      "studio": {
+        "alt": "工作室",
+        "title": "3F工作室",
+        "desc": "熱瑜伽工作室"
+      },
+      "hours24": {
+        "alt": "24小時",
+        "title": "24小時營業",
+        "desc": "※2F健身區"
+      },
+      "shoes": {
+        "alt": "穿鞋",
+        "title": "可穿鞋",
+        "desc": "※不可穿涼鞋・赤腳"
+      },
+      "parking": {
+        "alt": "停車場",
+        "title": "免費停車位6個",
+        "desc": "※另有自行車停放處"
+      },
+      "shower": {
+        "alt": "淋浴",
+        "title": "淋浴間",
+        "desc": "男女分開共19間"
+      },
+      "mist": {
+        "alt": "霧桑拿",
+        "title": "女性霧桑拿",
+        "desc": "約40℃"
+      },
+      "sauna": {
+        "alt": "桑拿",
+        "title": "男性乾桑拿",
+        "desc": "約80℃"
+      }
+    }
+  },
+  "banner": {
+    "trial": "免費參觀・體驗",
+    "appJoin": "立即入會",
+    "capacity": "先搶<span class=\"banner-capacity-num\">20</span>名限定",
+    "deadline": "12/26(六)〜1/3(日)",
+    "remainingPrefix": "剩餘",
+    "remainingLabel": "剩<br>餘",
+    "remainingUnit": "名",
+    "period": ""
+  },
+  "ui": {
+    "bannerToggle": "顯示或隱藏底部橫幅",
+    "bannerShow": "顯示底部橫幅",
+    "bannerHide": "隱藏底部橫幅"
+  }
+}
